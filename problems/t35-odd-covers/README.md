@@ -19,7 +19,7 @@
 
 ## 独立审查 §5.1 给出的 T37 加强下界
 
-在 $S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$ 的情形，$p$ 是奇素数，$e\ge 1$。令 $D(p,e)$ 为不限制完整群的最低实维数。记 $M_p(k)=k+v_p(k!)$，$k_0$ 为使 $M_p(k)\ge e$ 的最小正整数。[审查报告 §5.1](../../review/main.tex#L131-L147)在 [F08 §1](F08.md) 的阶数估计上得到
+在 $`S(X)=2\mathbb N_{\gt 0}\cup p^e\mathbb N_{\gt 0}`$ 的情形，$`p`$ 是奇素数，$`e\ge 1`$。令 $D(p,e)$ 为不限制完整群的最低实维数。记 $M_p(k)=k+v_p(k!)$，$`k_0`$ 为使 $M_p(k)\ge e$ 的最小正整数。[审查报告 §5.1](../../review/main.tex#L131-L147)在 [F08 §1](F08.md) 的阶数估计上得到
 
 $$
 D(p,e)\ge (p-1)k_0+2.
@@ -27,15 +27,15 @@ $$
 
 **多出的两维从哪里来？** 设实维数为 $N$。F08 先证明完整群阶被 $p^e$ 整除，再由有限线性群阶得到 $N\ge(p-1)k_0$。审查利用了平直流形的一条额外限制。若某线性部分 $R$ 没有特征值 1，则仿射提升 $x\mapsto Rx+b$ 在 $(I-R)^{-1}b$ 有不动点，违反覆盖变换作用的自由性。约化后仍有 $\det(I-R)=0$。
 
-假设恰有 $N=(p-1)k_0$，写 $k=k_0$。按 F08 选择模 $p^2$ 为原根的奇素数 $\ell$。在 $\mathrm{GL}_N(\mathbb F_\ell)$ 中，$k$ 个分圆块上的独立 $p$ 阶旋转与块置换的 Sylow $p$ 子群 $T$ 组成 $B\rtimes T$，其中 $B=\mathbb F_p^k$。群阶的 $p$ 进赋值恰为 $M_p(k)$，故经共轭可容纳完整群的 Sylow $p$ 子群 $P$。
+假设恰有 $N=(p-1)k_0$，写 $k=k_0$。按 F08 选择模 $p^2$ 为原根的奇素数 $\ell$。在 $`\mathrm{GL}_N(\mathbb F_\ell)`$ 中，$`k`$ 个分圆块上的独立 $p$ 阶旋转与块置换的 Sylow $p$ 子群 $T$ 组成 $B\rtimes T$，其中 $B=\mathbb F_p^k$。群阶的 $p$ 进赋值恰为 $M_p(k)$，故经共轭可容纳完整群的 Sylow $p$ 子群 $P$。
 
-令 $C=P\cap B$，令 $Q$ 为 $P$ 在 $T$ 中的像。$C$ 不能含全一向量，否则所有块都没有特征值 1。因而存在一个 $Q$ 轨道 $O$，使 $\mathbf 1_O\notin C$。若 $C\cap\mathbb F_p^O$ 非零，$p$ 群作用的轨道计数给出一个非零不动向量。它在 $O$ 上恒定，与前述选择矛盾。写 $\#O=p^a$，可得 $\dim C\le k-p^a$。又 $Q$ 在该轨道上一点的稳定子嵌入 $S_{k-1}$。于是
+令 $C=P\cap B$，令 $Q$ 为 $P$ 在 $T$ 中的像。$`C`$ 不能含全一向量，否则所有块都没有特征值 1。因而存在一个 $Q$ 轨道 $O$，使 $\mathbf 1_O\notin C$。若 $C\cap\mathbb F_p^O$ 非零，$`p`$ 群作用的轨道计数给出一个非零不动向量。它在 $O$ 上恒定，与前述选择矛盾。写 $`\#O=p^a`$，可得 $\dim C\le k-p^a$。又 $Q$ 在该轨道上一点的稳定子嵌入 $S_{k-1}$。于是
 
-$$
-e\le v_p(\#P)\le k-p^a+a+v_p((k-1)!)\le M_p(k-1)<e.
-$$
+```math
+e\le v_p(\#P)\le k-p^a+a+v_p((k-1)!)\le M_p(k-1)\lt e.
+```
 
-矛盾排除了端点。辛覆盖的维数为偶数，因此下界再增加两维。特别地，$1\le e\le p$ 时 $k_0=e$。若 $e=1$ 且 $p\equiv3\pmod4$，与 F08 上界合并得 $D(p,1)=p+1$。
+矛盾排除了端点。辛覆盖的维数为偶数，因此下界再增加两维。特别地，$`1\le e\le p`$ 时 $k_0=e$。若 $e=1$ 且 $p\equiv3\pmod4$，与 F08 上界合并得 $D(p,1)=p+1$。
 
 | $(p,e)$ | F08 §3 原区间 | 采用审查下界后 |
 |---|---:|---:|
@@ -48,15 +48,15 @@ $$
 
 ## 对应条目
 
-**T35**　任给有限正奇数清单 $\mathcal D$，有可定向闭平直流形使 $S(X)=2\mathbb N_{>0}\cup\bigcup_{d\in\mathcal D}d\mathbb N_{>0}$。含空清单及含 1 的情形。
+**T35**　任给有限正奇数清单 $\mathcal D$，有可定向闭平直流形使 $`S(X)=2\mathbb N_{\gt 0}\cup\bigcup_{d\in\mathcal D}d\mathbb N_{\gt 0}`$。含空清单及含 1 的情形。
 
 [F07](F07.md) · [原稿 F07](../../original/papers/F07.md) · [审查 §5](../../review/main.tex#L125-L127)
 
-**T36**　将 T35 清单约为非空整除反链且不含 1，置 $M=\operatorname{lcm}\mathcal D$。对 $M$ 的每个极大不在表中之约数 $b$，令 $q_b=\prod_{p\mid M:v_p(b)<v_p(M)}p^{v_p(b)+1}$，$F=\sum_b\varphi(q_b)$。二面体完整群下最小实维为 $F+2$ 或 $F+4$，分别对应 $F\bmod4=2,0$。含旋转阶为偶数的扩展。
+**T36**　将 T35 清单约为非空整除反链且不含 1，置 $`M=\mathop{\mathrm{lcm}}\nolimits\mathcal D`$。对 $M$ 的每个极大不在表中之约数 $b$，令 $`q_b=\prod_{p\mid M:v_p(b)\lt v_p(M)}p^{v_p(b)+1}`$，$`F=\sum_b\varphi(q_b)`$。二面体完整群下最小实维为 $F+2$ 或 $F+4$，分别对应 $F\bmod4=2,0$。含旋转阶为偶数的扩展。
 
 [F07](F07.md) · [原稿 F07](../../original/papers/F07.md) · [审查 §5](../../review/main.tex#L125-L127)
 
-**T37**　$S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$，$p$ 为奇素数，$e\ge1$。不限制完整群时最低实维数 $D(p,e)$ 满足 $e(p-1)^2/p\le D(p,e)\le ep+O(e)$，一致为 $\Theta(ep)$。与 T36 的 $\varphi(p^e)+O(1)$ 对比。附带奇偶修正的显式上界。
+**T37**　$`S(X)=2\mathbb N_{\gt 0}\cup p^e\mathbb N_{\gt 0}`$，$`p`$ 为奇素数，$`e\ge1`$。不限制完整群时最低实维数 $D(p,e)$ 满足 $e(p-1)^2/p\le D(p,e)\le ep+O(e)$，一致为 $\Theta(ep)$。与 T36 的 $\varphi(p^e)+O(1)$ 对比。附带奇偶修正的显式上界。
 
 [F08](F08.md) · [原稿 F08](../../original/papers/F08.md) · [审查 §5](../../review/main.tex#L129-L147)
 

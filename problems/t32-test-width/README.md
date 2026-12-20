@@ -18,6 +18,6 @@
 
 ## 对应条目
 
-**T32**　$n\ge r\ge3$，$\theta$ 为模 2 次数 $r$ 的稳定上同调运算。取 $\theta:K(\mathbb F_2,n+1)\to K(\mathbb F_2,n+1+r)$ 的同伦纤维。有限带基点 CW 测试空间以约化上同调跨度计宽，恢复 $\theta$ 只看逐对象映射类数所需最小宽度为 $r$，还看预合成的像大小则为 $\lfloor r/2\rfloor$。更窄时给出整个函子自然同构的反例。
+**T32**　$`n\ge r\ge3`$，$`\theta`$ 为模 2 次数 $r$ 的稳定上同调运算。取 $\theta:K(\mathbb F_2,n+1)\to K(\mathbb F_2,n+1+r)$ 的同伦纤维。有限带基点 CW 测试空间以约化上同调跨度计宽，恢复 $\theta$ 只看逐对象映射类数所需最小宽度为 $r$，还看预合成的像大小则为 $\lfloor r/2\rfloor$。更窄时给出整个函子自然同构的反例。
 
 [F03](F03.md) · [原稿 F03](../../original/papers/F03.md) · [审查 §6](../../review/main.tex#L160-L161)

@@ -20,14 +20,14 @@
 
 ## 对应条目
 
-**T21**　对每个无限有限生成虚自由群，所有充分大 $n$ 均有 $a_n>0$ 且 $\log a_n=\mu n\log n+O_G(n)$。不限制 $n$ 在某个等差数列。
+**T21**　对每个无限有限生成虚自由群，所有充分大 $n$ 均有 $`a_n\gt 0`$ 且 $\log a_n=\mu n\log n+O_G(n)$。不限制 $n$ 在某个等差数列。
 
 [E03](E03.md) · [原稿 E03](../../original/papers/E03.md) · [审查 §3](../../review/main.tex#L83-L85)
 
-**T23**　非虚循环、有限生成虚自由群满足 $\log a_n=\log H_n+O_G(\log n)$，且局部作用类型多面体上的极值给出同一精度的公式。随机作用以趋一概率有大小 $>n-J_G$ 的轨道。附虚循环边界。
+**T23**　非虚循环、有限生成虚自由群满足 $\log a_n=\log H_n+O_G(\log n)$，且局部作用类型多面体上的极值给出同一精度的公式。随机作用以趋一概率有大小 $`\gt n-J_G`$ 的轨道。附虚循环边界。
 
 [E05](E05.md) · [原稿 E05](../../original/papers/E05.md) · [审查 §3](../../review/main.tex#L87-L89)
 
-**T24**　无限有限生成虚自由群有 $\log a_n=\mu\log(n!)+n\log A+\sum_r b_r n^r+O_G(\log n)$，有限个 $0<r<1$ 为有理数，$A>0,b_r$ 为实代数数。论证涉及半代数选择、驻点方程与 Puiseux 展开。
+**T24**　无限有限生成虚自由群有 $\log a_n=\mu\log(n!)+n\log A+\sum_r b_r n^r+O_G(\log n)$，有限个 $`0\lt r\lt 1`$ 为有理数，$`A\gt 0,b_r`$ 为实代数数。论证涉及半代数选择、驻点方程与 Puiseux 展开。
 
 [E06](E06.md) · [原稿 E06](../../original/papers/E06.md) · [审查 §3](../../review/main.tex#L91-L92)

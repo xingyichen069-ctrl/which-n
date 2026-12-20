@@ -20,11 +20,11 @@
 
 ## 对应条目
 
-**T14**　给定 $t\ge1$ 及任意界 $B$，有一串逐项有限的 $f_n$ 在所有群中恰由 $t$ 个同构类型实现。它们的 $a_n$ 在 $n\le B$ 全同而整串两两不同。当 $t\ge2$ 时，在 $B<N<r<q<p_1<\cdots<p_t<2N$ 的奇素数构造中（群的呈示见 T15），$i<j$ 的首次差异恰在 $p_i$。附从自由子群计数恢复群图数据及有限截断界。
+**T14**　给定 $t\ge1$ 及任意界 $B$，有一串逐项有限的 $f_n$ 在所有群中恰由 $t$ 个同构类型实现。它们的 $a_n$ 在 $n\le B$ 全同而整串两两不同。当 $t\ge2$ 时，在 $`B\lt N\lt r\lt q\lt p_1\lt \cdots\lt p_t\lt 2N`$ 的奇素数构造中（群的呈示见 T15），$`i\lt j`$ 的首次差异恰在 $p_i$。附从自由子群计数恢复群图数据及有限截断界。
 
 [D03](D03.md) · [原稿 D03](../../original/papers/D03.md) · [审查 §8](../../review/main.tex#L183-L192)
 
-**T15**　固定 $t\ge2$，奇素数 $r<p_1<\dots<p_t$ 同在某二倍区间，另取不同奇素数 $q>r$ 且 $q\not\equiv1\bmod r$。令 $Q_i$ 由阶为 $p_j,r,q$ 的 $y_j,u_j,z$ 生成（$1\le j\le t$），只加 $y_j$ 两两交换、各 $y_j$ 与 $u_j$ 交换、$z$ 与 $u_i$ 交换的关系。对 $Q_i$，$\log a_n=((t-1)(1-1/r)+1-1/q-1/p_i)n\log n+O_{Q_i}(n)$。
+**T15**　固定 $t\ge2$，奇素数 $`r\lt p_1\lt \dots\lt p_t`$ 同在某二倍区间，另取不同奇素数 $`q\gt r`$ 且 $q\not\equiv1\bmod r$。令 $Q_i$ 由阶为 $p_j,r,q$ 的 $y_j,u_j,z$ 生成（$`1\le j\le t`$），只加 $y_j$ 两两交换、各 $y_j$ 与 $u_j$ 交换、$`z`$ 与 $u_i$ 交换的关系。对 $Q_i$，$`\log a_n=((t-1)(1-1/r)+1-1/q-1/p_i)n\log n+O_{Q_i}(n)`$。
 
 [D04](D04.md) · [原稿 D04](../../original/papers/D04.md) · [审查 §8](../../review/main.tex#L187-L194)
 
@@ -32,6 +32,6 @@
 
 [D04](D04.md) · [原稿 D04](../../original/papers/D04.md) · [审查 §8](../../review/main.tex#L187-L194)
 
-**T17**　在 T14 的 $N<r<q<p_1<\cdots<p_t<2N$ 版本，对 $i<j$，能区别 $Q_i,Q_j$ 的抽象有限商的最小忠实作用次数至少 $2p_i$。附阶下界和区分商显式上界。比较商的存在性，忽略满射重数。
+**T17**　在 T14 的 $`N\lt r\lt q\lt p_1\lt \cdots\lt p_t\lt 2N`$ 版本，对 $`i\lt j`$，能区别 $Q_i,Q_j$ 的抽象有限商的最小忠实作用次数至少 $2p_i$。附阶下界和区分商显式上界。比较商的存在性，忽略满射重数。
 
 [D05](D05.md) · [原稿 D05](../../original/papers/D05.md) · [审查 §8](../../review/main.tex#L196)

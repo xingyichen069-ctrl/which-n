@@ -31,7 +31,7 @@
 
 ### T01
 
-将 $m/b$ 约为 $r_b/d_b$，$(d_b)_P$ 仅保留 $P$ 内素因子及重数。$P\vdash_B m$ 当且仅当 $1\in\sum_{b\in B}\mathbb N_0 r_b/(d_b)_P$。给出统一反例模型。一般群、无挠群的强迫集是各 $\operatorname{Div}(b)$ 之并，阿贝尔群为 $\operatorname{Div}(\operatorname{lcm}B)$。
+将 $m/b$ 约为 $r_b/d_b$，$`(d_b)_P`$ 仅保留 $`P`$ 内素因子及重数。$`P\vdash_B m`$ 当且仅当 $`1\in\sum_{b\in B}\mathbb N_0 r_b/(d_b)_P`$。给出统一反例模型。一般群、无挠群的强迫集是各 $`\mathop{\mathrm{Div}}\nolimits(b)`$ 之并，阿贝尔群为 $`\mathop{\mathrm{Div}}\nolimits(\mathop{\mathrm{lcm}}\nolimits B)`$。
 
 [问题入口](problems/t01-root-implications/README.md) · [C01](problems/t01-root-implications/C01.md)
 
@@ -39,7 +39,7 @@
 
 ### T02
 
-同一非常值带基点闭路的逐点、同伦、整数同调开根表 $E,D,A$ 可同时实现当且仅当 $E=\operatorname{Div}(r)\subseteq D\subseteq A$，$D,A$ 取约数封闭，$A$ 对有限非空最小公倍数封闭。可数二维以内 CW 复形足够，有限表可取有限复形且有最低维判据。
+同一非常值带基点闭路的逐点、同伦、整数同调开根表 $E,D,A$ 可同时实现当且仅当 $`E=\mathop{\mathrm{Div}}\nolimits(r)\subseteq D\subseteq A`$，$`D,A`$ 取约数封闭，$`A`$ 对有限非空最小公倍数封闭。可数二维以内 CW 复形足够，有限表可取有限复形且有最低维判据。
 
 [问题入口](problems/t02-loop-roots/README.md) · [C02](problems/t02-loop-roots/C02.md)
 
@@ -55,7 +55,7 @@
 
 ### T04
 
-固定 $m\ge2$，无 $b$ 被 $m$ 整除。规则素数超过 C03 的显式界时，$P\subseteq U$ 成功当且仅当一张标记图在 $P$ 上的诱导子图有某个分量的标签交为空。
+固定 $m\ge2$，无 $b$ 被 $m$ 整除。规则素数超过 C03 的显式界时，$`P\subseteq U`$ 成功当且仅当一张标记图在 $P$ 上的诱导子图有某个分量的标签交为空。
 
 [问题入口](problems/t03-rule-cost/README.md) · [C03](problems/t03-rule-cost/C03.md)
 
@@ -63,7 +63,7 @@
 
 ### T04a
 
-在 T04 界下，空集和单点均失败时，成功对的图恰为可用 $\omega(m)$ 色着色的图。$\omega$ 计不同素因子。
+在 T04 界下，空集和单点均失败时，成功对的图恰为可用 $\omega(m)$ 色着色的图。$`\omega`$ 计不同素因子。
 
 [问题入口](problems/t03-rule-cost/README.md) · [C03](problems/t03-rule-cost/C03.md)
 
@@ -79,7 +79,7 @@
 
 ### T06
 
-全部有限输入的普遍推断可在固定 $\operatorname{lcm}B$ 维的复空间用同构分块和中心元行列式实现。作用可随目标和规则变化。给定相应推断闭合的有限非空表 $S$ 时最小环境维数为 $\operatorname{lcm}S$。
+全部有限输入的普遍推断可在固定 $`\mathop{\mathrm{lcm}}\nolimits B`$ 维的复空间用同构分块和中心元行列式实现。作用可随目标和规则变化。给定相应推断闭合的有限非空表 $S$ 时最小环境维数为 $`\mathop{\mathrm{lcm}}\nolimits S`$。
 
 [问题入口](problems/t01-root-implications/README.md) · [C05](problems/t01-root-implications/C05.md)
 
@@ -87,7 +87,7 @@
 
 ### T07
 
-两种指定的闭路与矩阵模型中，给定 $b_i\ge2$，对非空有限次数集 $F$ 且 $1\notin F$，联合要求的解类都由 $\{i:\operatorname{lcm}F\mid b_i\}$ 索引，遗忘要求对应包含。单项类数可反演来源重数。附一般化失败例。
+两种指定的闭路与矩阵模型中，给定 $b_i\ge2$，对非空有限次数集 $F$ 且 $1\notin F$，联合要求的解类都由 $`\{i:\mathop{\mathrm{lcm}}\nolimits F\mid b_i\}`$ 索引，遗忘要求对应包含。单项类数可反演来源重数。附一般化失败例。
 
 [问题入口](problems/t02-loop-roots/README.md) · [C06](problems/t02-loop-roots/C06.md)
 
@@ -103,7 +103,7 @@
 
 ### T09
 
-分类核心与 Bridson–Piwek 重合。无挠群 $G$，无限阶中心元 $h$，$Q=G/\langle h\rangle$ 有限生成虚自由。根类图表与各点非负整数标记分类 $(G,h)$，标记由中心化子秩反演。附图表同构提升与两种秩最小化。
+分类核心与 Bridson–Piwek 重合。无挠群 $G$，无限阶中心元 $h$，$`Q=G/\langle h\rangle`$ 有限生成虚自由。根类图表与各点非负整数标记分类 $(G,h)$，标记由中心化子秩反演。附图表同构提升与两种秩最小化。
 
 [问题入口](problems/t09-marked-groups/README.md) · [C09](problems/t09-marked-groups/C09.md)
 
@@ -111,7 +111,7 @@
 
 ### T10
 
-T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$L=\operatorname{lcm}M$。以 $Q$ 中指数 $L$ 的自由子群秩为成本，最小值为 $1-\sum_{a\in M}L/a$ 加 $M$ 上权 $L/\gcd(a,b)$ 的最小生成树费用。所有最优实现均来自这样的树。
+T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$`L=\mathop{\mathrm{lcm}}\nolimits M`$。以 $Q$ 中指数 $L$ 的自由子群秩为成本，最小值为 $1-\sum_{a\in M}L/a$ 加 $M$ 上权 $L/\gcd(a,b)$ 的最小生成树费用。所有最优实现均来自这样的树。
 
 [问题入口](problems/t10-optimal-types/README.md) · [C10](problems/t10-optimal-types/C10.md)
 
@@ -143,7 +143,7 @@ T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$
 
 ### T13
 
-固定 $|M|=m$，$\max A(M)=\lfloor m/2\rfloor!\lfloor(m-1)/2\rfloor!$。附实现、合并顺序的取等限制和匹配归纳。
+固定 $|M|=m$，$`\max A(M)=\lfloor m/2\rfloor!\lfloor(m-1)/2\rfloor!`$。附实现、合并顺序的取等限制和匹配归纳。
 
 [问题入口](problems/t10-optimal-types/README.md) · [D02](problems/t10-optimal-types/D02.md)
 
@@ -151,7 +151,7 @@ T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$
 
 ### T14
 
-给定 $t\ge1$ 及任意界 $B$，有一串逐项有限的 $f_n$ 在所有群中恰由 $t$ 个同构类型实现。它们的 $a_n$ 在 $n\le B$ 全同而整串两两不同。当 $t\ge2$ 时，在 $B<N<r<q<p_1<\cdots<p_t<2N$ 的奇素数构造中（群的呈示见 T15），$i<j$ 的首次差异恰在 $p_i$。附从自由子群计数恢复群图数据及有限截断界。
+给定 $t\ge1$ 及任意界 $B$，有一串逐项有限的 $f_n$ 在所有群中恰由 $t$ 个同构类型实现。它们的 $a_n$ 在 $n\le B$ 全同而整串两两不同。当 $t\ge2$ 时，在 $`B\lt N\lt r\lt q\lt p_1\lt \cdots\lt p_t\lt 2N`$ 的奇素数构造中（群的呈示见 T15），$`i\lt j`$ 的首次差异恰在 $p_i$。附从自由子群计数恢复群图数据及有限截断界。
 
 [问题入口](problems/t14-counting-fibres/README.md) · [D03](problems/t14-counting-fibres/D03.md)
 
@@ -159,7 +159,7 @@ T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$
 
 ### T15
 
-固定 $t\ge2$，奇素数 $r<p_1<\dots<p_t$ 同在某二倍区间，另取不同奇素数 $q>r$ 且 $q\not\equiv1\bmod r$。令 $Q_i$ 由阶为 $p_j,r,q$ 的 $y_j,u_j,z$ 生成（$1\le j\le t$），只加 $y_j$ 两两交换、各 $y_j$ 与 $u_j$ 交换、$z$ 与 $u_i$ 交换的关系。对 $Q_i$，$\log a_n=((t-1)(1-1/r)+1-1/q-1/p_i)n\log n+O_{Q_i}(n)$。
+固定 $t\ge2$，奇素数 $`r\lt p_1\lt \dots\lt p_t`$ 同在某二倍区间，另取不同奇素数 $`q\gt r`$ 且 $q\not\equiv1\bmod r$。令 $Q_i$ 由阶为 $p_j,r,q$ 的 $y_j,u_j,z$ 生成（$`1\le j\le t`$），只加 $y_j$ 两两交换、各 $y_j$ 与 $u_j$ 交换、$`z`$ 与 $u_i$ 交换的关系。对 $Q_i$，$`\log a_n=((t-1)(1-1/r)+1-1/q-1/p_i)n\log n+O_{Q_i}(n)`$。
 
 [问题入口](problems/t14-counting-fibres/README.md) · [D04](problems/t14-counting-fibres/D04.md)
 
@@ -175,7 +175,7 @@ T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$
 
 ### T17
 
-在 T14 的 $N<r<q<p_1<\cdots<p_t<2N$ 版本，对 $i<j$，能区别 $Q_i,Q_j$ 的抽象有限商的最小忠实作用次数至少 $2p_i$。附阶下界和区分商显式上界。比较商的存在性，忽略满射重数。
+在 T14 的 $`N\lt r\lt q\lt p_1\lt \cdots\lt p_t\lt 2N`$ 版本，对 $`i\lt j`$，能区别 $Q_i,Q_j$ 的抽象有限商的最小忠实作用次数至少 $2p_i$。附阶下界和区分商显式上界。比较商的存在性，忽略满射重数。
 
 [问题入口](problems/t14-counting-fibres/README.md) · [D05](problems/t14-counting-fibres/D05.md)
 
@@ -207,7 +207,7 @@ T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$
 
 ### T21
 
-对每个无限有限生成虚自由群，所有充分大 $n$ 均有 $a_n>0$ 且 $\log a_n=\mu n\log n+O_G(n)$。不限制 $n$ 在某个等差数列。
+对每个无限有限生成虚自由群，所有充分大 $n$ 均有 $`a_n\gt 0`$ 且 $\log a_n=\mu n\log n+O_G(n)$。不限制 $n$ 在某个等差数列。
 
 [问题入口](problems/t21-all-indices/README.md) · [E03](problems/t21-all-indices/E03.md)
 
@@ -215,7 +215,7 @@ T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$
 
 ### T22
 
-$b\ge3$ 个 $V_4$ 沿路径以二阶边群相连，另自由积 $s\ge0$ 个二阶群。固定所得整串 $f_n$ 后，所有群中可能的 $\mu$ 恰为 $(b-2+2s+j)/4$，$0\le j\le b-2$ 为整数。每个值有代表在 $a_3$ 即可区分。
+$b\ge3$ 个 $V_4$ 沿路径以二阶边群相连，另自由积 $s\ge0$ 个二阶群。固定所得整串 $f_n$ 后，所有群中可能的 $\mu$ 恰为 $(b-2+2s+j)/4$，$`0\le j\le b-2`$ 为整数。每个值有代表在 $a_3$ 即可区分。
 
 [问题入口](problems/t22-growth-spectrum/README.md) · [E04](problems/t22-growth-spectrum/E04.md)
 
@@ -223,7 +223,7 @@ $b\ge3$ 个 $V_4$ 沿路径以二阶边群相连，另自由积 $s\ge0$ 个二�
 
 ### T23
 
-非虚循环、有限生成虚自由群满足 $\log a_n=\log H_n+O_G(\log n)$，且局部作用类型多面体上的极值给出同一精度的公式。随机作用以趋一概率有大小 $>n-J_G$ 的轨道。附虚循环边界。
+非虚循环、有限生成虚自由群满足 $\log a_n=\log H_n+O_G(\log n)$，且局部作用类型多面体上的极值给出同一精度的公式。随机作用以趋一概率有大小 $`\gt n-J_G`$ 的轨道。附虚循环边界。
 
 [问题入口](problems/t21-all-indices/README.md) · [E05](problems/t21-all-indices/E05.md)
 
@@ -231,7 +231,7 @@ $b\ge3$ 个 $V_4$ 沿路径以二阶边群相连，另自由积 $s\ge0$ 个二�
 
 ### T24
 
-无限有限生成虚自由群有 $\log a_n=\mu\log(n!)+n\log A+\sum_r b_r n^r+O_G(\log n)$，有限个 $0<r<1$ 为有理数，$A>0,b_r$ 为实代数数。论证涉及半代数选择、驻点方程与 Puiseux 展开。
+无限有限生成虚自由群有 $\log a_n=\mu\log(n!)+n\log A+\sum_r b_r n^r+O_G(\log n)$，有限个 $`0\lt r\lt 1`$ 为有理数，$`A\gt 0,b_r`$ 为实代数数。论证涉及半代数选择、驻点方程与 Puiseux 展开。
 
 [问题入口](problems/t21-all-indices/README.md) · [E06](problems/t21-all-indices/E06.md)
 
@@ -239,7 +239,7 @@ $b\ge3$ 个 $V_4$ 沿路径以二阶边群相连，另自由积 $s\ge0$ 个二�
 
 ### T25
 
-在有限树上各顶点群均为有限循环群，且该群图的基本群无限时，$\mu+1$ 由两两顶点不交的有效候选子树的最大总权重给出。有效性由边像阶和局部互素条件递推。
+在有限树上各顶点群均为有限循环群，且该群图的基本群无限时，$`\mu+1`$ 由两两顶点不交的有效候选子树的最大总权重给出。有效性由边像阶和局部互素条件递推。
 
 [问题入口](problems/t25-local-formulas/README.md) · [E07](problems/t25-local-formulas/E07.md)
 
@@ -247,7 +247,7 @@ $b\ge3$ 个 $V_4$ 沿路径以二阶边群相连，另自由积 $s\ge0$ 个二�
 
 ### T26
 
-弦图允许非平凡有限顶点群及有限生成的无限顶点群，后者在所有充分大的 $n$ 满足 $\log a_n=\mu_v n\log n+O(n)$，$\mu_v\ge0$。在无限顶点取独立集，删去其闭邻域，对剩余有限顶点用 T19 求权重并加上选中点的 $1+\mu_v$。最大值给出 $\log h_n$ 的主系数，图积无限时减一给出 $\log a_n$ 的主系数。
+弦图允许非平凡有限顶点群及有限生成的无限顶点群，后者在所有充分大的 $n$ 满足 $\log a_n=\mu_v n\log n+O(n)$，$`\mu_v\ge0`$。在无限顶点取独立集，删去其闭邻域，对剩余有限顶点用 T19 求权重并加上选中点的 $1+\mu_v$。最大值给出 $\log h_n$ 的主系数，图积无限时减一给出 $\log a_n$ 的主系数。
 
 [问题入口](problems/t25-local-formulas/README.md) · [E07](problems/t25-local-formulas/E07.md)
 
@@ -255,7 +255,7 @@ $b\ge3$ 个 $V_4$ 沿路径以二阶边群相连，另自由积 $s\ge0$ 个二�
 
 ### T27
 
-将 $2m$ 个符号配对，取各对之和所张成空间的最小维数 $d$。则 $S(X)=2^d\mathbb N_{>0}$，最小次数的辛覆盖与取到最小值的不同子空间一一对应。
+将 $2m$ 个符号配对，取各对之和所张成空间的最小维数 $d$。则 $`S(X)=2^d\mathbb N_{\gt 0}`$，最小次数的辛覆盖与取到最小值的不同子空间一一对应。
 
 [问题入口](problems/t27-flat-covers/README.md) · [F01](problems/t27-flat-covers/F01.md)
 
@@ -295,7 +295,7 @@ $b\ge3$ 个 $V_4$ 沿路径以二阶边群相连，另自由积 $s\ge0$ 个二�
 
 ### T32
 
-$n\ge r\ge3$，$\theta$ 为模 2 次数 $r$ 的稳定上同调运算。取 $\theta:K(\mathbb F_2,n+1)\to K(\mathbb F_2,n+1+r)$ 的同伦纤维。有限带基点 CW 测试空间以约化上同调跨度计宽，恢复 $\theta$ 只看逐对象映射类数所需最小宽度为 $r$，还看预合成的像大小则为 $\lfloor r/2\rfloor$。更窄时给出整个函子自然同构的反例。
+$n\ge r\ge3$，$`\theta`$ 为模 2 次数 $r$ 的稳定上同调运算。取 $\theta:K(\mathbb F_2,n+1)\to K(\mathbb F_2,n+1+r)$ 的同伦纤维。有限带基点 CW 测试空间以约化上同调跨度计宽，恢复 $\theta$ 只看逐对象映射类数所需最小宽度为 $r$，还看预合成的像大小则为 $\lfloor r/2\rfloor$。更窄时给出整个函子自然同构的反例。
 
 [问题入口](problems/t32-test-width/README.md) · [F03](problems/t32-test-width/F03.md)
 
@@ -311,7 +311,7 @@ $n\ge r\ge3$，$\theta$ 为模 2 次数 $r$ 的稳定上同调运算。取 $\the
 
 ### T34
 
-待专项复审。有限生成、非虚循环的虚自由群，且每个非单位挠元的中心化子有限。对有限群图表示，$a_n\sim nH_n(G)\sim n\prod_v H_n(A_v)/\prod_e H_n(E_e)$，无向边各一次。随机作用不传递概率等价于 $n^{-\mu}$。附常数项、格指数证明与渐近等价类有限性。
+待专项复审。有限生成、非虚循环的虚自由群，且每个非单位挠元的中心化子有限。对有限群图表示，$`a_n\sim nH_n(G)\sim n\prod_v H_n(A_v)/\prod_e H_n(E_e)`$，无向边各一次。随机作用不传递概率等价于 $n^{-\mu}$。附常数项、格指数证明与渐近等价类有限性。
 
 [问题入口](problems/t34-exact-asymptotics/README.md) · [F05](problems/t34-exact-asymptotics/F05.md) · [F06](problems/t34-exact-asymptotics/F06.md)
 
@@ -319,7 +319,7 @@ $n\ge r\ge3$，$\theta$ 为模 2 次数 $r$ 的稳定上同调运算。取 $\the
 
 ### T35
 
-任给有限正奇数清单 $\mathcal D$，有可定向闭平直流形使 $S(X)=2\mathbb N_{>0}\cup\bigcup_{d\in\mathcal D}d\mathbb N_{>0}$。含空清单及含 1 的情形。
+任给有限正奇数清单 $\mathcal D$，有可定向闭平直流形使 $`S(X)=2\mathbb N_{\gt 0}\cup\bigcup_{d\in\mathcal D}d\mathbb N_{\gt 0}`$。含空清单及含 1 的情形。
 
 [问题入口](problems/t35-odd-covers/README.md) · [F07](problems/t35-odd-covers/F07.md)
 
@@ -327,7 +327,7 @@ $n\ge r\ge3$，$\theta$ 为模 2 次数 $r$ 的稳定上同调运算。取 $\the
 
 ### T36
 
-将 T35 清单约为非空整除反链且不含 1，置 $M=\operatorname{lcm}\mathcal D$。对 $M$ 的每个极大不在表中之约数 $b$，令 $q_b=\prod_{p\mid M:v_p(b)<v_p(M)}p^{v_p(b)+1}$，$F=\sum_b\varphi(q_b)$。二面体完整群下最小实维为 $F+2$ 或 $F+4$，分别对应 $F\bmod4=2,0$。含旋转阶为偶数的扩展。
+将 T35 清单约为非空整除反链且不含 1，置 $`M=\mathop{\mathrm{lcm}}\nolimits\mathcal D`$。对 $M$ 的每个极大不在表中之约数 $b$，令 $`q_b=\prod_{p\mid M:v_p(b)\lt v_p(M)}p^{v_p(b)+1}`$，$`F=\sum_b\varphi(q_b)`$。二面体完整群下最小实维为 $F+2$ 或 $F+4$，分别对应 $F\bmod4=2,0$。含旋转阶为偶数的扩展。
 
 [问题入口](problems/t35-odd-covers/README.md) · [F07](problems/t35-odd-covers/F07.md)
 
@@ -335,7 +335,7 @@ $n\ge r\ge3$，$\theta$ 为模 2 次数 $r$ 的稳定上同调运算。取 $\the
 
 ### T37
 
-$S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$，$p$ 为奇素数，$e\ge1$。不限制完整群时最低实维数 $D(p,e)$ 满足 $e(p-1)^2/p\le D(p,e)\le ep+O(e)$，一致为 $\Theta(ep)$。与 T36 的 $\varphi(p^e)+O(1)$ 对比。附带奇偶修正的显式上界。
+$`S(X)=2\mathbb N_{\gt 0}\cup p^e\mathbb N_{\gt 0}`$，$`p`$ 为奇素数，$`e\ge1`$。不限制完整群时最低实维数 $D(p,e)$ 满足 $e(p-1)^2/p\le D(p,e)\le ep+O(e)$，一致为 $\Theta(ep)$。与 T36 的 $\varphi(p^e)+O(1)$ 对比。附带奇偶修正的显式上界。
 
 [问题入口](problems/t35-odd-covers/README.md) · [F08](problems/t35-odd-covers/F08.md)
 
@@ -353,7 +353,7 @@ $S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$，$p$ 为奇素数，$e\ge1$。不�
 
 ### U02
 
-对拓扑空间 $X$，令 $C(X)$ 记录有连续幂等、循环对称 $n$ 元操作的元数。$mn\in C(X)$ 当且仅当 $m,n\in C(X)$。任给素数集 $P$，可用圆的逆极限使 $C(X)$ 恰为全体素因子均在 $P$ 中的正整数。
+对拓扑空间 $X$，令 $C(X)$ 记录有连续幂等、循环对称 $n$ 元操作的元数。$`mn\in C(X)`$ 当且仅当 $m,n\in C(X)$。任给素数集 $P$，可用圆的逆极限使 $C(X)$ 恰为全体素因子均在 $P$ 中的正整数。
 
 [问题入口](problems/u01-operations/README.md) · [A01](problems/u01-operations/A01.md)
 
@@ -401,7 +401,7 @@ $S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$，$p$ 为奇素数，$e\ge1$。不�
 
 ### U08
 
-题 A1。实六维中可用一个共同权重重建恒等算子的互异等角直线数恰为 $\{6,7,16\}$。比较符号和、模二行列式、正交补维数排除 9，以及交替型与显式符号向量构造 16。
+题 A1。实六维中可用一个共同权重重建恒等算子的互异等角直线数恰为 $`\{6,7,16\}`$。比较符号和、模二行列式、正交补维数排除 9，以及交替型与显式符号向量构造 16。
 
 [问题入口](problems/u08-four-problems/README.md) · [B03](problems/u08-four-problems/B03.md) · [B04](problems/u08-four-problems/B04.md) · [B05](problems/u08-four-problems/B05.md) · [B07](problems/u08-four-problems/B07.md)
 
@@ -409,7 +409,7 @@ $S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$，$p$ 为奇素数，$e\ge1$。不�
 
 ### U09
 
-题 A2。对 $f(t)=(2\cos t-\cos(34t))/(5-4\cos(35t))$，在一周期内互异平移后总和恒零的项数恰为正的 $5a+7b$，$a,b\ge0$ 为整数。比较 Fourier 矩与有理函数极点分组、矩阵消元与核维数。附分圆多项式不可约性证明。
+题 A2。对 $f(t)=(2\cos t-\cos(34t))/(5-4\cos(35t))$，在一周期内互异平移后总和恒零的项数恰为正的 $5a+7b$，$`a,b\ge0`$ 为整数。比较 Fourier 矩与有理函数极点分组、矩阵消元与核维数。附分圆多项式不可约性证明。
 
 [问题入口](problems/u08-four-problems/README.md) · [B03](problems/u08-four-problems/B03.md) · [B04](problems/u08-four-problems/B04.md) · [B05](problems/u08-four-problems/B05.md) · [B07](problems/u08-four-problems/B07.md)
 
@@ -417,7 +417,7 @@ $S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$，$p$ 为奇素数，$e\ge1$。不�
 
 ### U10
 
-题 B1。对给定正整数 $n$ 和整数时刻集 $T$，存在同一组初位 $(x_j)_{0\le j<n}$ 使每个 $t\in T$ 的 $j\mapsto x_j+tj\bmod n$ 均为排列，当且仅当对每个素数 $p\mid n$，$T$ 模 $p$ 至少漏掉一个余类。可行时能取 $x_j=bj$。题设七时刻 $0,1,2,3,5,6,11$ 的判据为 $\gcd(n,42)=1$。附插值与有限差分证明。
+题 B1。对给定正整数 $n$ 和整数时刻集 $T$，存在同一组初位 $`(x_j)_{0\le j\lt n}`$ 使每个 $t\in T$ 的 $j\mapsto x_j+tj\bmod n$ 均为排列，当且仅当对每个素数 $p\mid n$，$`T`$ 模 $p$ 至少漏掉一个余类。可行时能取 $x_j=bj$。题设七时刻 $0,1,2,3,5,6,11$ 的判据为 $\gcd(n,42)=1$。附插值与有限差分证明。
 
 [问题入口](problems/u08-four-problems/README.md) · [B03](problems/u08-four-problems/B03.md) · [B04](problems/u08-four-problems/B04.md) · [B06](problems/u08-four-problems/B06.md) · [B07](problems/u08-four-problems/B07.md)
 
@@ -433,7 +433,7 @@ $S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$，$p$ 为奇素数，$e\ge1$。不�
 
 ### U12
 
-任意非空有限排除素集 $P$ 最少用 $\max P$ 个时刻实现，亦有无限构造。对非空整数时刻集，所有长度共用一张普通整数初位表当且仅当是单点或 $\{a,a+2\}$。两组问题的逐模线性解与约化图甚至可同构，而整数表的存在性不同。
+任意非空有限排除素集 $P$ 最少用 $\max P$ 个时刻实现，亦有无限构造。对非空整数时刻集，所有长度共用一张普通整数初位表当且仅当是单点或 $`\{a,a+2\}`$。两组问题的逐模线性解与约化图甚至可同构，而整数表的存在性不同。
 
 [问题入口](problems/u12-orbits/README.md) · [B09](problems/u12-orbits/B09.md)
 
@@ -441,7 +441,7 @@ $S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$，$p$ 为奇素数，$e\ge1$。不�
 
 ### U13
 
-在素数 $p$ 与有限群 $H\le G$ 的同步作用中，单点轨道相同且大小 $p^{k_i}$，$[G:H]=p^a$，每对轨道至少扩大 $p^b$ 倍，$1\le b\le a$。必有 $\sum_i p^{-(a-b+1)k_i}\le1$。当 $b=1$ 或所有 $k_i$ 都是同一 $L\ge a$ 的正倍数时充分。若等长 $k=b\le a$，最多 $p^a$ 个位置，能严格改进该界。
+在素数 $p$ 与有限群 $H\le G$ 的同步作用中，单点轨道相同且大小 $p^{k_i}$，$`[G:H]=p^a`$，每对轨道至少扩大 $p^b$ 倍，$`1\le b\le a`$。必有 $\sum_i p^{-(a-b+1)k_i}\le1$。当 $b=1$ 或所有 $k_i$ 都是同一 $L\ge a$ 的正倍数时充分。若等长 $k=b\le a$，最多 $p^a$ 个位置，能严格改进该界。
 
 [问题入口](problems/u12-orbits/README.md) · [B10](problems/u12-orbits/B10.md)
 
@@ -457,7 +457,7 @@ $S(X)=2\mathbb N_{>0}\cup p^e\mathbb N_{>0}$，$p$ 为奇素数，$e\ge1$。不�
 
 ### U15
 
-门槛 $|P|\ge k$，$r=k-1$ 固定时，最低成本为 $\binom Nr-N(2^{r-1}-1)/r+O_k(1)$。含取等情形、余数修正与有限搜索。另查最小点割计数的关系。
+门槛 $|P|\ge k$，$`r=k-1`$ 固定时，最低成本为 $\binom Nr-N(2^{r-1}-1)/r+O_k(1)$。含取等情形、余数修正与有限搜索。另查最小点割计数的关系。
 
 [问题入口](problems/t03-rule-cost/README.md) · [C04](problems/t03-rule-cost/C04.md)
 

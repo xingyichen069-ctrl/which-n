@@ -18,11 +18,11 @@
 
 ## 对应条目
 
-**T02**　同一非常值带基点闭路的逐点、同伦、整数同调开根表 $E,D,A$ 可同时实现当且仅当 $E=\operatorname{Div}(r)\subseteq D\subseteq A$，$D,A$ 取约数封闭，$A$ 对有限非空最小公倍数封闭。可数二维以内 CW 复形足够，有限表可取有限复形且有最低维判据。
+**T02**　同一非常值带基点闭路的逐点、同伦、整数同调开根表 $E,D,A$ 可同时实现当且仅当 $`E=\mathop{\mathrm{Div}}\nolimits(r)\subseteq D\subseteq A`$，$`D,A`$ 取约数封闭，$`A`$ 对有限非空最小公倍数封闭。可数二维以内 CW 复形足够，有限表可取有限复形且有最低维判据。
 
 [C02](C02.md) · [原稿 C02](../../original/papers/C02.md) · [审查 §9](../../review/main.tex#L211)
 
-**T07**　两种指定的闭路与矩阵模型中，给定 $b_i\ge2$，对非空有限次数集 $F$ 且 $1\notin F$，联合要求的解类都由 $\{i:\operatorname{lcm}F\mid b_i\}$ 索引，遗忘要求对应包含。单项类数可反演来源重数。附一般化失败例。
+**T07**　两种指定的闭路与矩阵模型中，给定 $b_i\ge2$，对非空有限次数集 $F$ 且 $1\notin F$，联合要求的解类都由 $`\{i:\mathop{\mathrm{lcm}}\nolimits F\mid b_i\}`$ 索引，遗忘要求对应包含。单项类数可反演来源重数。附一般化失败例。
 
 [C06](C06.md) · [原稿 C06](../../original/papers/C06.md) · [审查 §9](../../review/main.tex#L222)
 

@@ -21,7 +21,7 @@
 
 ## 对应条目
 
-**T10**　T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$L=\operatorname{lcm}M$。以 $Q$ 中指数 $L$ 的自由子群秩为成本，最小值为 $1-\sum_{a\in M}L/a$ 加 $M$ 上权 $L/\gcd(a,b)$ 的最小生成树费用。所有最优实现均来自这样的树。
+**T10**　T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$`L=\mathop{\mathrm{lcm}}\nolimits M`$。以 $Q$ 中指数 $L$ 的自由子群秩为成本，最小值为 $1-\sum_{a\in M}L/a$ 加 $M$ 上权 $L/\gcd(a,b)$ 的最小生成树费用。所有最优实现均来自这样的树。
 
 [C10](C10.md) · [原稿 C10](../../original/papers/C10.md) · [审查 §7](../../review/main.tex#L169-L173)
 
@@ -33,7 +33,7 @@
 
 [D01](D01.md) · [原稿 D01](../../original/papers/D01.md) · [审查 §7](../../review/main.tex#L175-L177)
 
-**T13**　固定 $|M|=m$，$\max A(M)=\lfloor m/2\rfloor!\lfloor(m-1)/2\rfloor!$。附实现、合并顺序的取等限制和匹配归纳。
+**T13**　固定 $|M|=m$，$`\max A(M)=\lfloor m/2\rfloor!\lfloor(m-1)/2\rfloor!`$。附实现、合并顺序的取等限制和匹配归纳。
 
 [D02](D02.md) · [原稿 D02](../../original/papers/D02.md) · [审查 §7](../../review/main.tex#L175-L177)
 

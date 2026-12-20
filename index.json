@@ -1334,7 +1334,7 @@
         "https://arxiv.org/abs/1202.3245"
       ],
       "lines": 196,
-      "chars": 6327,
+      "chars": 6430,
       "original": "original/papers/A01.md"
     },
     "A02": {
@@ -1368,7 +1368,7 @@
       ],
       "urls": [],
       "lines": 90,
-      "chars": 3906,
+      "chars": 4027,
       "original": "original/papers/A02.md"
     },
     "A03": {
@@ -1410,7 +1410,7 @@
       ],
       "urls": [],
       "lines": 111,
-      "chars": 4662,
+      "chars": 4716,
       "original": "original/papers/A03.md"
     },
     "B01": {
@@ -1450,7 +1450,7 @@
         "https://www.cs.cmu.edu/~venkatg/teaching/ITCS-spr2013/notes/lect-jan17.pdf"
       ],
       "lines": 85,
-      "chars": 4453,
+      "chars": 4489,
       "original": "original/papers/B01.md"
     },
     "B02": {
@@ -1476,7 +1476,7 @@
       ],
       "urls": [],
       "lines": 39,
-      "chars": 882,
+      "chars": 895,
       "original": "original/papers/B02.md"
     },
     "B03": {
@@ -1502,7 +1502,7 @@
       ],
       "urls": [],
       "lines": 165,
-      "chars": 4983,
+      "chars": 5075,
       "original": "original/papers/B03.md"
     },
     "B04": {
@@ -1568,7 +1568,7 @@
       ],
       "urls": [],
       "lines": 216,
-      "chars": 7124,
+      "chars": 7287,
       "original": "original/papers/B04.md"
     },
     "B05": {
@@ -1604,7 +1604,7 @@
         "https://arxiv.org/abs/math/9511209"
       ],
       "lines": 92,
-      "chars": 3341,
+      "chars": 3403,
       "original": "original/papers/B05.md"
     },
     "B06": {
@@ -1642,7 +1642,7 @@
       ],
       "urls": [],
       "lines": 106,
-      "chars": 3208,
+      "chars": 3272,
       "original": "original/papers/B06.md"
     },
     "B07": {
@@ -1668,7 +1668,7 @@
       ],
       "urls": [],
       "lines": 63,
-      "chars": 2537,
+      "chars": 2576,
       "original": "original/papers/B07.md"
     },
     "B08": {
@@ -1699,7 +1699,7 @@
         "https://arxiv.org/abs/1904.05813"
       ],
       "lines": 31,
-      "chars": 1875,
+      "chars": 1881,
       "original": "original/papers/B08.md"
     },
     "B09": {
@@ -1725,7 +1725,7 @@
       ],
       "urls": [],
       "lines": 85,
-      "chars": 2971,
+      "chars": 3021,
       "original": "original/papers/B09.md"
     },
     "B10": {
@@ -1763,7 +1763,7 @@
         "https://arxiv.org/abs/1904.05813"
       ],
       "lines": 127,
-      "chars": 5461,
+      "chars": 5529,
       "original": "original/papers/B10.md"
     },
     "B11": {
@@ -1791,7 +1791,7 @@
         "https://www.cs.bgu.ac.il/~beimel/Papers/Survey.pdf"
       ],
       "lines": 54,
-      "chars": 2400,
+      "chars": 2408,
       "original": "original/papers/B11.md"
     },
     "C01": {
@@ -1829,7 +1829,7 @@
       ],
       "urls": [],
       "lines": 146,
-      "chars": 4388,
+      "chars": 4498,
       "original": "original/papers/C01.md"
     },
     "C02": {
@@ -1871,7 +1871,7 @@
         "https://arxiv.org/abs/1107.1489"
       ],
       "lines": 116,
-      "chars": 4994,
+      "chars": 5182,
       "original": "original/papers/C02.md"
     },
     "C03": {
@@ -1917,7 +1917,7 @@
       ],
       "urls": [],
       "lines": 186,
-      "chars": 5925,
+      "chars": 6051,
       "original": "original/papers/C03.md"
     },
     "C04": {
@@ -1955,7 +1955,7 @@
       ],
       "urls": [],
       "lines": 139,
-      "chars": 5600,
+      "chars": 5653,
       "original": "original/papers/C04.md"
     },
     "C05": {
@@ -1983,7 +1983,7 @@
         "https://math.mit.edu/~etingof/replect.pdf"
       ],
       "lines": 93,
-      "chars": 3702,
+      "chars": 3847,
       "original": "original/papers/C05.md"
     },
     "C06": {
@@ -2013,7 +2013,7 @@
       ],
       "urls": [],
       "lines": 87,
-      "chars": 3257,
+      "chars": 3313,
       "original": "original/papers/C06.md"
     },
     "C07": {
@@ -2059,7 +2059,7 @@
         "https://msp.org/ant/2007/1-1/ant-v1-n1-p02-s.pdf"
       ],
       "lines": 138,
-      "chars": 5423,
+      "chars": 5525,
       "original": "original/papers/C07.md"
     },
     "C08": {
@@ -2090,7 +2090,7 @@
         "https://arxiv.org/abs/1908.09227"
       ],
       "lines": 62,
-      "chars": 3468,
+      "chars": 3478,
       "original": "original/papers/C08.md"
     },
     "C09": {
@@ -2130,7 +2130,7 @@
         "https://arxiv.org/pdf/1307.8297"
       ],
       "lines": 117,
-      "chars": 5461,
+      "chars": 5521,
       "original": "original/papers/C09.md"
     },
     "C10": {
@@ -2162,7 +2162,7 @@
         "https://arxiv.org/pdf/2409.20513#page=12"
       ],
       "lines": 89,
-      "chars": 3426,
+      "chars": 3471,
       "original": "original/papers/C10.md"
     },
     "C11": {
@@ -2188,7 +2188,7 @@
         "https://doi.org/10.4230/LIPIcs.ICALP.2021.105"
       ],
       "lines": 51,
-      "chars": 2271,
+      "chars": 2333,
       "original": "original/papers/C11.md"
     },
     "D01": {
@@ -2214,7 +2214,7 @@
       ],
       "urls": [],
       "lines": 102,
-      "chars": 4048,
+      "chars": 4146,
       "original": "original/papers/D01.md"
     },
     "D02": {
@@ -2248,7 +2248,7 @@
       ],
       "urls": [],
       "lines": 118,
-      "chars": 3912,
+      "chars": 3985,
       "original": "original/papers/D02.md"
     },
     "D03": {
@@ -2293,7 +2293,7 @@
         "https://www.math.auckland.ac.nz/~obrien/research/gnu.pdf#page=8"
       ],
       "lines": 166,
-      "chars": 6179,
+      "chars": 6337,
       "original": "original/papers/D03.md"
     },
     "D04": {
@@ -2321,7 +2321,7 @@
         "https://arxiv.org/pdf/1105.1297#page=2"
       ],
       "lines": 115,
-      "chars": 4338,
+      "chars": 4521,
       "original": "original/papers/D04.md"
     },
     "D05": {
@@ -2350,7 +2350,7 @@
         "https://arxiv.org/pdf/2409.20513#page=2"
       ],
       "lines": 61,
-      "chars": 3905,
+      "chars": 4013,
       "original": "original/papers/D05.md"
     },
     "D06": {
@@ -2370,7 +2370,7 @@
         "https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf"
       ],
       "lines": 46,
-      "chars": 2136,
+      "chars": 2166,
       "original": "original/papers/D06.md"
     },
     "D07": {
@@ -2436,7 +2436,7 @@
         "https://ems.press/content/serial-article-files/32030#page=5"
       ],
       "lines": 145,
-      "chars": 5224,
+      "chars": 5380,
       "original": "original/papers/E01.md"
     },
     "E02": {
@@ -2472,7 +2472,7 @@
         "https://arxiv.org/pdf/0910.4419#page=12"
       ],
       "lines": 135,
-      "chars": 5963,
+      "chars": 6080,
       "original": "original/papers/E02.md"
     },
     "E03": {
@@ -2508,7 +2508,7 @@
         "https://arxiv.org/pdf/1105.1297#page=2"
       ],
       "lines": 93,
-      "chars": 4255,
+      "chars": 4353,
       "original": "original/papers/E03.md"
     },
     "E04": {
@@ -2538,7 +2538,7 @@
       ],
       "urls": [],
       "lines": 96,
-      "chars": 3614,
+      "chars": 3666,
       "original": "original/papers/E04.md"
     },
     "E05": {
@@ -2568,7 +2568,7 @@
       ],
       "urls": [],
       "lines": 135,
-      "chars": 4195,
+      "chars": 4281,
       "original": "original/papers/E05.md"
     },
     "E06": {
@@ -2600,7 +2600,7 @@
         "https://doi.org/10.1007/s002220050091"
       ],
       "lines": 107,
-      "chars": 3390,
+      "chars": 3451,
       "original": "original/papers/E06.md"
     },
     "E07": {
@@ -2622,7 +2622,7 @@
       ],
       "urls": [],
       "lines": 114,
-      "chars": 4672,
+      "chars": 4723,
       "original": "original/papers/E07.md"
     },
     "E08": {
@@ -2656,7 +2656,7 @@
         "https://doi.org/10.1006/jabr.1997.7089"
       ],
       "lines": 30,
-      "chars": 2229,
+      "chars": 2231,
       "original": "original/papers/E08.md"
     },
     "F01": {
@@ -2693,7 +2693,7 @@
         "https://arxiv.org/pdf/1005.1157#page=3"
       ],
       "lines": 105,
-      "chars": 4410,
+      "chars": 4466,
       "original": "original/papers/F01.md"
     },
     "F02": {
@@ -2726,7 +2726,7 @@
         "https://arxiv.org/pdf/1001.2554#page=2"
       ],
       "lines": 114,
-      "chars": 4857,
+      "chars": 4896,
       "original": "original/papers/F02.md"
     },
     "F03": {
@@ -2766,7 +2766,7 @@
         "https://www.math.ias.edu/~lurie/917notes/Lecture7.pdf"
       ],
       "lines": 129,
-      "chars": 4936,
+      "chars": 5074,
       "original": "original/papers/F03.md"
     },
     "F04": {
@@ -2811,7 +2811,7 @@
         "https://doi.org/10.1023/A:1022441506632"
       ],
       "lines": 140,
-      "chars": 6877,
+      "chars": 6992,
       "original": "original/papers/F04.md"
     },
     "F05": {
@@ -2844,7 +2844,7 @@
         "https://link.springer.com/content/pdf/10.1007/s002220050091.pdf#page=13"
       ],
       "lines": 208,
-      "chars": 6990,
+      "chars": 7181,
       "original": "original/papers/F05.md"
     },
     "F06": {
@@ -2870,7 +2870,7 @@
       ],
       "urls": [],
       "lines": 67,
-      "chars": 2691,
+      "chars": 2727,
       "original": "original/papers/F06.md"
     },
     "F07": {
@@ -2919,7 +2919,7 @@
         "https://doi.org/10.1017/S0305004198002709"
       ],
       "lines": 167,
-      "chars": 8195,
+      "chars": 8406,
       "original": "original/papers/F07.md"
     },
     "F08": {
@@ -2941,7 +2941,7 @@
       ],
       "urls": [],
       "lines": 71,
-      "chars": 3043,
+      "chars": 3127,
       "original": "original/papers/F08.md"
     },
     "F09": {
@@ -2963,7 +2963,7 @@
       ],
       "urls": [],
       "lines": 25,
-      "chars": 1381,
+      "chars": 1383,
       "original": "original/papers/F09.md"
     },
     "G01": {
@@ -3013,7 +3013,7 @@
         "https://arxiv.org/abs/1201.0557"
       ],
       "lines": 165,
-      "chars": 9765,
+      "chars": 9945,
       "original": "original/papers/G01.md"
     }
   },

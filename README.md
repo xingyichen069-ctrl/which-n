@@ -210,10 +210,12 @@ xelatex -halt-on-error main.tex
 
 ## 文件下载与校验
 
+`original/` 中的稿件按 GitHub 的公式语法排版，保留送审原稿的行号。逐字节核对时，请使用 `Math_AI_Review.zip` 及其中的 `SHA256SUMS.txt`。
+
 | 文件 | 内容 |
 | --- | --- |
-| [Math_AI_Review.zip](downloads/Math_AI_Review.zip) | 原始稿件、命题索引、文献及附带程序，对应 `original/` |
+| [Math_AI_Review.zip](downloads/Math_AI_Review.zip) | 送审原件、命题索引、文献、附带程序及包内校验清单 |
 | [FULL_TEXT.txt](downloads/FULL_TEXT.txt) | 同一批稿件的纯文本合订本 |
 | [独立数学审查-源码与复核.zip](downloads/独立数学审查-源码与复核.zip) | 审查报告、逐项索引、LaTeX 源码、复核程序及输出，对应 `review/` |
 
-[下载文件的 SHA-256 校验值](downloads/SHA256SUMS.txt) · [原始压缩包内部校验清单](original/SHA256SUMS.txt)
+[下载文件的 SHA-256 校验值](downloads/SHA256SUMS.txt) · [网页原稿的 SHA-256 校验值](original/SHA256SUMS.txt)
