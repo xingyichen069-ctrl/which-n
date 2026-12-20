@@ -4,6 +4,12 @@
 
 [分篇原稿](original/papers) · [命题清单](original/00_FIRST_PASS.txt) · [参考文献](original/REFERENCES.md) · [独立审查报告](review/main.pdf) · [逐项审查索引](review/审查索引.md)
 
+> **征求独立审读**　我们尤其希望同行核查以下两处论证，并提供相关文献线索。另见[后续研究与复算](research/README.md)。
+>
+> **[T20 · 虚自由群的子群增长判据](problems/t20-euler-equality/E02.md)**　§3 构造的顶点作用限制到每条边后，两端是否总是同构？
+>
+> **[T19 的推广 · 任意有限群图积](research/t19/graph-products.md)**　一般图的候选证明涉及 Baik–Petri–Raimbault 猜想 B。§4 所列的重建信息是否足以推出式 (6) 的计数上界？
+
 ## 研究问题
 
 给定数学对象 $X$ 及依赖正整数 $n$ 的性质 $P$，记其**成立集**为

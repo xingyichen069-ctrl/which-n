@@ -6,12 +6,12 @@
 
 ## 优先审读与文献重合
 
-**优先看 [T20](#t20)，其次看 [T19](#t19)。** 两项都有明确的文献参照和可以单独检验的证明步骤。以下判断针对各条的具体增量。它们是 AI 辅助研究稿，独立初审和有限复算均不足以认定首创性或证明全部结论。
+**优先审读 [T20](#t20) 与 [T19](#t19)。** [后续研究与复算](research/README.md)单列原审查范围以外的工作。 两项都有明确的文献参照和可以单独检验的证明步骤。以下判断针对各条的具体增量。它们是 AI 辅助研究稿，独立初审和有限复算均不足以认定首创性或证明全部结论。
 
 | 类别 | 条目 | 值得核对的部分 |
 |---|---|---|
 | 较强原创性候选 | [T20](problems/t20-euler-equality/README.md) | [Schlage-Puchta](https://arxiv.org/pdf/1105.1297#page=2) 已有一般线性规划和对称素阶合并判据，[Eisenmann](https://doi.org/10.4171/JEMS/522) 已有充分条件。这里主张一般充要判据和严格差下界。查 E02 §3 如何令单个素阶共轭类产生增益，同时保证每条边的两端作用同构。 |
-| 较强原创性候选 | [T19](problems/t19-chordal-graphs/README.md) | [Baik–Petri–Raimbault 的猜想 B](https://arxiv.org/pdf/1805.03893#page=5) 已提出二阶顶点群的公式，并有一般下界。增量候选是弦图上允许任意非平凡有限顶点群的匹配上界及线性误差。查 E01 §3 的交袋补偿。一般图仍待研究。 |
+| 较强原创性候选 | [T19](problems/t19-chordal-graphs/README.md) | [Baik–Petri–Raimbault 的猜想 B](https://arxiv.org/pdf/1805.03893#page=5) 已提出二阶顶点群的公式，并有一般下界。增量候选是弦图上允许任意非平凡有限顶点群的匹配上界及线性误差。查 E01 §3 的交袋补偿。另有[一般图的候选证明](research/t19/graph-products.md)，请核对 §4 的标号恢复与 §5 的归纳。 |
 | 递进结果 | [T21、T23、T24](problems/t21-all-indices/README.md) | 分开审查所有大指数的补点、换边后逆像数的多项式界和驻点分支的收敛展开。T24 在非虚循环情形依赖 T23。 |
 | 高价值，需专项复核 | [T34](problems/t34-exact-asymptotics/README.md) | 非平凡合并的精确常数依赖格指数与统一尾界。复算比值在大样本回落，极限仍需证明。审查 §4 的反例只针对放宽中心化子条件的版本。 |
 | 可独立审读 | [T33](problems/t33-parallel-structures/F04.md) · [U18](problems/t33-parallel-structures/cuts.md) | 分开核查几何恢复的观测阶和整数单位割表示的唯一性。一般整数锥支撑上界已有文献。U18 的独立写法仍计入同一条。 |
@@ -191,6 +191,8 @@ T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$
 
 ### T19
 
+[后续一般图候选证明](research/t19/graph-products.md) · [线性余项的适用条件](research/t19/linear-error.md) · [操作上限与反演](research/t19/support-bounds.md)
+
 弦图上顶点群为非平凡有限群。对诱导不交团的顶点子集最大化各团 $1-1/\prod_{v\in C}|F_v|$ 之和，得 $\gamma$。图积满足 $\log h_n=\gamma n\log n+O(n)$，图非完全时 $\log a_n=(\gamma-1)n\log n+O(n)$。
 
 [问题入口](problems/t19-chordal-graphs/README.md) · [E01](problems/t19-chordal-graphs/E01.md)
@@ -198,6 +200,8 @@ T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$
 [原稿 E01](original/papers/E01.md) · [独立审查 §2（优先送审＋独立枚举）](review/main.tex#L70)
 
 ### T20
+
+[格计数应用与定性替证](research/t20/lattice-growth.md) · [两个局部域](research/t20/local-fields.md) · [衰减修正](research/t20/corrections.md)
 
 无限有限生成虚自由群满足 $\mu=-\chi$ 当且仅当每个非单位挠元的中心化子都虚循环，等价于对任何素数 $p$ 都不含 $C_p\times F_2$，其中 $F_2$ 为二生成元自由群。附严格差的下界和传递作用极值公式。
 
