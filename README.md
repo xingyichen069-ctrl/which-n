@@ -1,30 +1,75 @@
-# which-n
-An inquiry into the relationship between numbers, structures, and operations.
+# which-n · 维度、性质与操作
 
+**Abstract.** For which natural numbers does a mathematical property hold, and what can the resulting set reveal about the underlying structure and its operations? These notes study this inverse problem for roots of group elements, subgroups of finite index, and finite covers of flat manifolds. We compare three kinds of data: the admissible integers, the number of realizations at each integer, and the maps relating realizations at different integers.
 
-## For which natural numbers does a mathematical property hold, and what can the resulting set reveal about the underlying structure and its operations?
+[分篇原稿](original/papers) · [命题清单](original/00_FIRST_PASS.txt) · [参考文献](original/REFERENCES.md) · [独立审查报告](review/main.pdf) · [逐项审查索引](review/审查索引.md)
 
-## 维度、性质与操作
+## 研究问题
 
-这里收录 50 篇数学稿件及其独立审查，涉及开根与实现问题、虚自由群的子群增长、覆盖空间和辛结构。原稿与审查分开保存，可按题号对照证明、审查意见和复算结果。
+给定数学对象 $X$ 及依赖正整数 $n$ 的性质 $P$，记其**成立集**为
 
-[阅读审查报告（PDF，13 页）](review/main.pdf) · [查找 58 条主张](review/审查索引.md) · [阅读原稿全文](downloads/FULL_TEXT.txt) · [浏览分篇正文](original/papers)
+$$
+\mathcal{S}_P(X)=\lbrace n\in\mathbb{Z}_{\ge 1}:P(X,n)\rbrace.
+$$
 
-## 从哪里开始
+固定 $P$，考察映射 $X\mapsto\mathcal{S}_P(X)$ 的像与纤维。哪些正整数集可以实现？给定一个可实现的集合，能否确定 $X$ 的同构类，或至少确定实现它所需的最小秩或最小维数？当成立集不足以区分两个对象时，还可以逐项记录解的个数，以及不同次数的解之间的相容关系。
 
-| 关注的问题 | 原文 | 对照审查报告 |
-| --- | --- | --- |
-| 普通子群和自由子群的增长系数何时相等？ | [T20 · E02](original/papers/E02.md) | 第 2 页：素阶子群与边作用的拼接 |
-| 弦图上的图积怎样计数？ | [T19 · E01](original/papers/E01.md) | 第 2、12 页：交袋估计与有限检验范围 |
-| 如何从增长上极限得到逐项渐近？ | [T21](original/papers/E03.md)、[T23](original/papers/E05.md)、[T24](original/papers/E06.md) | 第 3 页：连接件、计数误差与展开 |
-| 精确渐近常数对假设有多敏感？ | [T34 · F05](original/papers/F05.md)、[格指数 · F06](original/papers/F06.md) | 第 4 页：比值复算及放宽假设后的反例 |
-| 如何降低实现指定辛覆盖次数谱的维数？ | [T35–36 · F07](original/papers/F07.md)、[T37 · F08](original/papers/F08.md) | 第 5 页：更强的维数下界 |
+例如，循环群 $C_6$ 与对称群 $S_3$ 的子群指数集均为 $\lbrace 1,2,3,6\rbrace$。两群的自由子群计数也完全相同：唯一的自由子群是平凡群，指数为 $6$。但 $C_6$ 只有一个指数为 $3$ 的子群，而 $S_3$ 有三个，分别由三个换位生成。这个例子说明，即使知道全部可行指数和每个指数处的自由子群数，也未必能恢复全部子群数。
 
-> 这些材料是待检验的研究稿。审查深度因条目而异，有限算例不能替代一般证明。报告中的独立推导、反例和改稿建议没有改写进原稿；本仓库不代表正式同行评审或发表优先权认定。
+## 代表性命题
 
-## 原稿目录
+以下编号沿用原稿。各项结论的假设、证明及文献归属见所链接的分篇正文。
 
-[题目与结论清单](original/00_FIRST_PASS.txt) · [原始索引](original/index.json) · [原稿文献](original/REFERENCES.md) · [原稿说明](original/README.txt) · [原稿附带代码](original/code)
+### 一、根的共轭类与相容映射
+
+设 $h\in Z(G)$。令 $R_n(G,h)$ 为方程 $w^n=h$ 的解在 $G$ 中的共轭类集合。若 $d\mid n$，取幂给出自然映射
+
+$$
+r_{n,d}:R_n(G,h)\longrightarrow R_d(G,h),\qquad [w]\longmapsto [w^{n/d}].
+$$
+
+[定理 8](original/papers/C07.md) 研究逆向实现：整除偏序上任一取值于有限集、仅有限多层非空且第一层为单点的反变函子，都可由这样的根类及取幂映射实现。具体地，可取一个维数至多为二的有限连通 CW 复形，其基本群 $G$ 无挠，其中一条嵌入圆代表无限阶中心元 $h$。
+
+若进一步要求 $Q=G/\langle h\rangle$ 为有限生成虚自由群，[定理 9](original/papers/C09.md) 用根类图表和中心化子的第一 Betti 数分类带标记对 $(G,h)$。固定开根次数集后，[定理 10](original/papers/C10.md) 以 $Q$ 中最小指数自由子群的秩衡量实现代价，将代价最小化归结为加权最小生成树问题。[定理 18](original/papers/D06.md) 说明，在这类最优实现中，商群的自由子群计数可以恢复各层根类数，却未必能恢复层间映射。
+
+### 二、子群计数与同构类型
+
+记 $a_n(G)$ 为 $G$ 中指数恰为 $n$ 的子群数，记 $f_n(G)$ 为其中的自由子群数。两者均计实际子群，不按共轭合并。
+
+[定理 14](original/papers/D03.md) 将上述有限群例子中的非唯一性推广到任意给定的重数。对任意正整数 $t$ 和 $B$，存在一个自由子群计数序列，在所有群中恰有 $t$ 个同构类实现它。这些群均为有限生成的无限虚自由群。它们的 $a_n$ 在 $n\le B$ 时逐项相同，但完整序列两两不同。[定理 15–16](original/papers/D04.md) 进一步比较首次分歧的位置与长期增长率。
+
+### 三、虚自由群的子群增长
+
+设 $G$ 为有限生成的无限虚自由群，定义
+
+$$
+\mu(G)=\limsup_{n\to\infty}\frac{\log a_n(G)}{n\log n},\qquad
+\mu_f(G)=\limsup_{n\to\infty}\frac{\log f_n(G)}{n\log n},
+$$
+
+约定 $\log 0=-\infty$。自由子群的增长系数满足 $\mu_f(G)=-\chi(G)$，其中 $\chi(G)$ 是群的 Euler 示性数。[定理 20](original/papers/E02.md) 断言，等式 $\mu(G)=\mu_f(G)$ 成立当且仅当每个非单位有限阶元素的中心化子都是虚循环群。等价地，群 $G$ 不含任何同构于 $C_p\times F_2$ 的子群，其中 $p$ 为素数，而 $F_2$ 为秩二自由群。
+
+[定理 19](original/papers/E01.md) 研究非完全弦图上的图积。当各顶点群均为非平凡有限群时，可在所有由互不相邻的团组成的诱导子图上最大化团权之和，从而求得增长系数。[定理 21](original/papers/E03.md)、[23](original/papers/E05.md) 和 [24](original/papers/E06.md) 依次讨论逐项增长、传递作用的计数误差及对数渐近展开。[定理 34](original/papers/F05.md) 在 $G$ 非虚循环且上述中心化子均为**有限群**的更强假设下，给出带显式常数的渐近等价式；其格指数计算见[配套引理](original/papers/F06.md)。
+
+### 四、辛覆盖的次数与最小维数
+
+设 $X$ 为闭连通平直流形。若 $X$ 存在一个连通的 $n$ 层覆盖，其覆盖空间上存在辛形式，就称 $n$ 为可行次数。记所有可行次数的集合为 $S(X)$。[定理 35](original/papers/F07.md) 给出一族实现：对任意有限正奇数集 $\mathcal{D}$，存在可定向的 $X$ 满足
+
+$$
+S(X)=2\mathbb{Z}_{\ge 1} \cup \bigcup_{d\in\mathcal{D}}d\mathbb{Z}_{\ge 1}.
+$$
+
+取奇素数 $p$ 和正整数 $e$，令 $\mathcal{D}=\lbrace p^e\rbrace$。[定理 36](original/papers/F07.md) 与[定理 37](original/papers/F08.md) 给出两种不同的维数代价。若线性完整群限定为二面体群，最低实维数为 $\varphi(p^e)+2$ 或 $\varphi(p^e)+4$；若不限制完整群，则最低实维数为 $\Theta(ep)$。固定 $p$ 时，前者随 $e$ 指数增长，后者仅线性增长。
+
+## 原稿与审查范围
+
+原稿共 50 篇，包括研究笔记、题解、证明附录与例表。[原始索引](original/index.json) 收录 37 条编号定理、2 条带字母编号的推论及 19 条其他主张。
+
+[独立审查报告](review/main.pdf) 对 58 条主张作分组初审，并对部分证明作独立推导和有限复算。报告第 4 节的反例针对定理 34 **放宽假设后的命题**；第 5.1 节给出对定理 37 下界的补强。两者均属于审查意见，未并入原稿。各条的核查深度见[审查索引](review/审查索引.md)；审查不构成正式同行评议或发表优先权认定。
+
+## 分篇目录
+
+[原稿说明](original/README.txt) · [原稿附带程序](original/code) · [审查报告文献库](review/references.bib)
 
 <details>
 <summary>A · 操作、生成与可分辨性（3 篇）</summary>
@@ -118,21 +163,22 @@ An inquiry into the relationship between numbers, structures, and operations.
 
 </details>
 
-## 独立复核与编译
+## 计算复现与报告编译
 
-审查报告的 [LaTeX 源码](review/main.tex)、[BibTeX 文献库](review/references.bib)、[复核说明](review/README.txt) 和脚本均在 `review/`。该目录与 `original/code/` 中的原稿计算程序相互独立。
-
-在仓库根目录使用 Python 3.10 或更新版本，仅需标准库，不要开启 `-O`：
+`review/` 中的两份复核程序独立于原稿代码，仅依赖 Python 3.10 及以上版本的标准库。在仓库根目录执行以下命令，保留默认的断言检查：
 
 ```sh
 python3 review/check_finite.py downloads/Math_AI_Review.zip downloads/FULL_TEXT.txt
 python3 review/check_ratio.py
 ```
 
-- [有限计算输出](review/finite-results.txt)：包括材料一致性、单位根零和、树枚举、子群计数、弦图、奇偶模式及维数下界检验。
-- [渐近比值输出](review/ratio-results.txt)：小规模使用精确分数交叉验证；大规模使用浮点计算，截断估计不包括舍入误差。
+- [有限枚举](review/finite-results.txt) 覆盖若干指定参数下的单位根零和、生成树、群作用和表示重数问题。例如，定理 19 的五点检验只考察通过顶点群直积的作用，未穷举图积的全部作用。
+- [渐近比值计算](review/ratio-results.txt) 以换位嵌入的合并自由积 $S_3\ast_{C_2}S_3$ 为例。小规模计算用精确分数交叉验证；大规模计算的截断估计不包含浮点舍入误差。数值结果不能代替极限证明。
 
-在带有 XeLaTeX、BibTeX、ctex 与 Fandol 字体的 TeX 环境中编译报告：
+<details>
+<summary>编译独立审查报告（XeLaTeX 与 BibTeX）</summary>
+
+[主稿](review/main.tex) 与[文献库](review/references.bib) 可在包含 `ctex` 和 Fandol 字体的 TeX 环境中编译。依赖及输出字段见[复核说明](review/README.txt)。
 
 ```sh
 cd review
@@ -142,12 +188,14 @@ xelatex -halt-on-error main.tex
 xelatex -halt-on-error main.tex
 ```
 
-## 下载和校验
+</details>
+
+## 文件下载与校验
 
 | 文件 | 内容 |
 | --- | --- |
-| [Math_AI_Review.zip](downloads/Math_AI_Review.zip) | 原始压缩包，展开内容对应 `original/` |
-| [FULL_TEXT.txt](downloads/FULL_TEXT.txt) | 同一批稿件的全文版 |
-| [独立数学审查-源码与复核.zip](downloads/独立数学审查-源码与复核.zip) | 报告、索引、源码、文献、复算程序和输出，展开内容对应 `review/` |
+| [Math_AI_Review.zip](downloads/Math_AI_Review.zip) | 原始稿件、命题索引、文献及附带程序，对应 `original/` |
+| [FULL_TEXT.txt](downloads/FULL_TEXT.txt) | 同一批稿件的纯文本合订本 |
+| [独立数学审查-源码与复核.zip](downloads/独立数学审查-源码与复核.zip) | 审查报告、逐项索引、LaTeX 源码、复核程序及输出，对应 `review/` |
 
-[三个下载文件的 SHA-256](downloads/SHA256SUMS.txt) · [原包内部校验清单](original/SHA256SUMS.txt)
+[下载文件的 SHA-256 校验值](downloads/SHA256SUMS.txt) · [原始压缩包内部校验清单](original/SHA256SUMS.txt)
