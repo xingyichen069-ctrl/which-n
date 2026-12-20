@@ -1,0 +1,3108 @@
+{
+  "version": 3,
+  "language": "zh-Hans",
+  "encoding": "UTF-8",
+  "line_origin": 1,
+  "schema_note": "编号沿用送审原稿。documents 中 path 指当前分题稿，original 指送审原稿。papers 为主材料，read_with 为配读，compare 为对照。statement_line 指分题稿中的起始行，从 1 开始。review 中 pages 指审查 PDF 页码，source 指原稿审查段落，index_line 指独立审查索引行。",
+  "claims": [
+    {
+      "id": "U01",
+      "group": "A　操作、生成与可分辨性",
+      "claim": "给定有限非空正整数集 $D$。有限维复代数的不可约含幺表示维数集可恰为任意 $D$。连通 CW 复形的连通有限覆盖次数集可恰为 $D$，当且仅当某个阶为 $\\max D$ 的有限群的全体子群指数构成 $D$。",
+      "papers": [
+        "A01"
+      ],
+      "read_with": [],
+      "compare": [],
+      "topic": "problems/u01-operations/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L245",
+        "index_line": 55
+      }
+    },
+    {
+      "id": "U02",
+      "group": "A　操作、生成与可分辨性",
+      "claim": "对拓扑空间 $X$，令 $C(X)$ 记录有连续幂等、循环对称 $n$ 元操作的元数。$mn\\in C(X)$ 当且仅当 $m,n\\in C(X)$。任给素数集 $P$，可用圆的逆极限使 $C(X)$ 恰为全体素因子均在 $P$ 中的正整数。",
+      "papers": [
+        "A01"
+      ],
+      "read_with": [],
+      "compare": [],
+      "topic": "problems/u01-operations/README.md",
+      "review": {
+        "pages": [
+          11,
+          12
+        ],
+        "source": "review/main.tex#L245",
+        "index_line": 56
+      }
+    },
+    {
+      "id": "U03",
+      "group": "A　操作、生成与可分辨性",
+      "claim": "对有限高度闭包算子，生成全体所需最少起点数等于最长严格闭集链长，当且仅当闭包满足交换公理。对非零有限维实空间 $V$ 及含幺实算子代数 $A$，在 $V^2$ 上用加法和同步 $A$ 作用，这个等式等价于 $A$ 为除环。另给非线性反例。",
+      "papers": [
+        "A02"
+      ],
+      "read_with": [],
+      "compare": [],
+      "topic": "problems/u01-operations/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L247",
+        "index_line": 57
+      }
+    },
+    {
+      "id": "U04",
+      "group": "A　操作、生成与可分辨性",
+      "claim": "要求一个非负实读数保加、保乘、保单位。由 $T^2=I+T$ 的二端口矩阵生成的半环强制黄金比例，扩大可用矩阵后可无此读数。另证均匀二元线性状态中 $n$ 个公平且两两独立的读数允许维数恰为 $\\lceil\\log_2(n+1)\\rceil$ 到 $n$。",
+      "papers": [
+        "A03"
+      ],
+      "read_with": [],
+      "compare": [],
+      "topic": "problems/u01-operations/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L247",
+        "index_line": 58
+      }
+    },
+    {
+      "id": "U05",
+      "group": "A　操作、生成与可分辨性",
+      "claim": "同一约数表下，圆值函数有从二、三次根合成六次根的自然公式。六元集上的等长循环置换不总有与重命名相容的选择。给出 $S_3$ 反例和有限群作用下以各子群固定点判定等变选择的充要条件。",
+      "papers": [
+        "A03"
+      ],
+      "read_with": [],
+      "compare": [],
+      "topic": "problems/u01-operations/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L247",
+        "index_line": 59
+      }
+    },
+    {
+      "id": "U06",
+      "group": "A　操作、生成与可分辨性",
+      "claim": "对两套行为集 $\\mathcal A,\\mathcal B\\subseteq Y^X$，若值域 $Y$ 离散，则全部有限限制的记录相同当且仅当在乘积拓扑中的闭包相同，行为集本身仍可不同。附非离散反例、同基数子集的分辨性差异，以及可消去交换合并下一个单位强制唯一整数分解的充分条件。",
+      "papers": [
+        "A03"
+      ],
+      "read_with": [],
+      "compare": [],
+      "topic": "problems/u01-operations/README.md",
+      "review": {
+        "pages": [
+          11,
+          12
+        ],
+        "source": "review/main.tex#L247",
+        "index_line": 60
+      }
+    },
+    {
+      "id": "U07",
+      "group": "B　具体题的证明、变式与推广",
+      "claim": "比较相同成立集的不同理由。含偶维球面的自由循环作用、Lucas 数位法、置换开根、多种分解中的重数反演与相邻反例。G01 的 78 行是背景题库，部分仅给出处或线索。",
+      "papers": [
+        "B01",
+        "C08",
+        "G01"
+      ],
+      "read_with": [],
+      "compare": [],
+      "topic": "problems/u07-examples/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L249",
+        "index_line": 61
+      }
+    },
+    {
+      "id": "U08",
+      "group": "B　具体题的证明、变式与推广",
+      "claim": "题 A1。实六维中可用一个共同权重重建恒等算子的互异等角直线数恰为 $\\{6,7,16\\}$。比较符号和、模二行列式、正交补维数排除 9，以及交替型与显式符号向量构造 16。",
+      "papers": [
+        "B03",
+        "B04",
+        "B05",
+        "B07"
+      ],
+      "read_with": [
+        "B02"
+      ],
+      "compare": [
+        "B08"
+      ],
+      "topic": "problems/u08-four-problems/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L251",
+        "index_line": 62
+      }
+    },
+    {
+      "id": "U09",
+      "group": "B　具体题的证明、变式与推广",
+      "claim": "题 A2。对 $f(t)=(2\\cos t-\\cos(34t))/(5-4\\cos(35t))$，在一周期内互异平移后总和恒零的项数恰为正的 $5a+7b$，$a,b\\ge0$ 为整数。比较 Fourier 矩与有理函数极点分组、矩阵消元与核维数。附分圆多项式不可约性证明。",
+      "papers": [
+        "B03",
+        "B04",
+        "B05",
+        "B07"
+      ],
+      "read_with": [
+        "B02"
+      ],
+      "compare": [
+        "B08"
+      ],
+      "topic": "problems/u08-four-problems/README.md",
+      "review": {
+        "pages": [
+          11,
+          12
+        ],
+        "source": "review/main.tex#L251",
+        "index_line": 63
+      }
+    },
+    {
+      "id": "U10",
+      "group": "B　具体题的证明、变式与推广",
+      "claim": "题 B1。对给定正整数 $n$ 和整数时刻集 $T$，存在同一组初位 $(x_j)_{0\\le j<n}$ 使每个 $t\\in T$ 的 $j\\mapsto x_j+tj\\bmod n$ 均为排列，当且仅当对每个素数 $p\\mid n$，$T$ 模 $p$ 至少漏掉一个余类。可行时能取 $x_j=bj$。题设七时刻 $0,1,2,3,5,6,11$ 的判据为 $\\gcd(n,42)=1$。附插值与有限差分证明。",
+      "papers": [
+        "B03",
+        "B04",
+        "B06",
+        "B07"
+      ],
+      "read_with": [
+        "B02"
+      ],
+      "compare": [
+        "B08"
+      ],
+      "topic": "problems/u08-four-problems/README.md",
+      "review": {
+        "pages": [
+          11,
+          12
+        ],
+        "source": "review/main.tex#L253",
+        "index_line": 64
+      }
+    },
+    {
+      "id": "U11",
+      "group": "B　具体题的证明、变式与推广",
+      "claim": "题 B2。两组各 $n$ 张正整数牌，一组互异、一组有重数。独立均匀抽牌的和可与两份 $1,\\ldots,n$ 的均匀和同分布，当且仅当 $n$ 有至少两个不同素因子。含混合进位、单独移动 $\\Phi_{pq}$ 及素幂排除法。",
+      "papers": [
+        "B03",
+        "B04",
+        "B06",
+        "B08"
+      ],
+      "read_with": [
+        "B02"
+      ],
+      "compare": [],
+      "topic": "problems/u08-four-problems/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L253",
+        "index_line": 65
+      }
+    },
+    {
+      "id": "U12",
+      "group": "B　具体题的证明、变式与推广",
+      "claim": "任意非空有限排除素集 $P$ 最少用 $\\max P$ 个时刻实现，亦有无限构造。对非空整数时刻集，所有长度共用一张普通整数初位表当且仅当是单点或 $\\{a,a+2\\}$。两组问题的逐模线性解与约化图甚至可同构，而整数表的存在性不同。",
+      "papers": [
+        "B09"
+      ],
+      "read_with": [
+        "B03"
+      ],
+      "compare": [
+        "B08"
+      ],
+      "topic": "problems/u12-orbits/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L253",
+        "index_line": 66
+      }
+    },
+    {
+      "id": "U13",
+      "group": "B　具体题的证明、变式与推广",
+      "claim": "在素数 $p$ 与有限群 $H\\le G$ 的同步作用中，单点轨道相同且大小 $p^{k_i}$，$[G:H]=p^a$，每对轨道至少扩大 $p^b$ 倍，$1\\le b\\le a$。必有 $\\sum_i p^{-(a-b+1)k_i}\\le1$。当 $b=1$ 或所有 $k_i$ 都是同一 $L\\ge a$ 的正倍数时充分。若等长 $k=b\\le a$，最多 $p^a$ 个位置，能严格改进该界。",
+      "papers": [
+        "B10"
+      ],
+      "read_with": [],
+      "compare": [
+        "B08"
+      ],
+      "topic": "problems/u12-orbits/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L255",
+        "index_line": 67
+      }
+    },
+    {
+      "id": "U14",
+      "group": "B　具体题的证明、变式与推广",
+      "claim": "一比特且指数 2 时，单点不可分而两点可分的图恰是不交完全二部图加孤点。去掉各点容量限制可实现任意图，可在有限位置集上指定任意不含单点与空集的向上封闭可分族。",
+      "papers": [
+        "B11"
+      ],
+      "read_with": [
+        "B10"
+      ],
+      "compare": [
+        "B08"
+      ],
+      "topic": "problems/u12-orbits/README.md",
+      "review": {
+        "pages": [
+          11
+        ],
+        "source": "review/main.tex#L255",
+        "index_line": 68
+      }
+    },
+    {
+      "id": "T01",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "将 $m/b$ 约为 $r_b/d_b$，$(d_b)_P$ 仅保留 $P$ 内素因子及重数。$P\\vdash_B m$ 当且仅当 $1\\in\\sum_{b\\in B}\\mathbb N_0 r_b/(d_b)_P$。给出统一反例模型。一般群、无挠群的强迫集是各 $\\operatorname{Div}(b)$ 之并，阿贝尔群为 $\\operatorname{Div}(\\operatorname{lcm}B)$。",
+      "papers": [
+        "C01"
+      ],
+      "read_with": [],
+      "compare": [],
+      "statement_line": 74,
+      "topic": "problems/t01-root-implications/README.md",
+      "review": {
+        "pages": [
+          9
+        ],
+        "source": "review/main.tex#L204-L209",
+        "index_line": 11
+      }
+    },
+    {
+      "id": "T02",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "同一非常值带基点闭路的逐点、同伦、整数同调开根表 $E,D,A$ 可同时实现当且仅当 $E=\\operatorname{Div}(r)\\subseteq D\\subseteq A$，$D,A$ 取约数封闭，$A$ 对有限非空最小公倍数封闭。可数二维以内 CW 复形足够，有限表可取有限复形且有最低维判据。",
+      "papers": [
+        "C02"
+      ],
+      "read_with": [
+        "C01"
+      ],
+      "compare": [],
+      "statement_line": 25,
+      "topic": "problems/t02-loop-roots/README.md",
+      "review": {
+        "pages": [
+          9,
+          12
+        ],
+        "source": "review/main.tex#L211",
+        "index_line": 12
+      }
+    },
+    {
+      "id": "T03",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "给定有限规则素数集 $U$，可选同一个 $m$，仅变动 $B$ 实现 $2^U$ 上任意向上封闭的成功族。另有 $b/m$ 接近 2 的约束版本。",
+      "papers": [
+        "C03"
+      ],
+      "read_with": [
+        "C01"
+      ],
+      "compare": [],
+      "statement_line": 36,
+      "topic": "problems/t03-rule-cost/README.md",
+      "review": {
+        "pages": [
+          9
+        ],
+        "source": "review/main.tex#L213",
+        "index_line": 13
+      }
+    },
+    {
+      "id": "T04",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "固定 $m\\ge2$，无 $b$ 被 $m$ 整除。规则素数超过 C03 的显式界时，$P\\subseteq U$ 成功当且仅当一张标记图在 $P$ 上的诱导子图有某个分量的标签交为空。",
+      "papers": [
+        "C03"
+      ],
+      "read_with": [
+        "C01"
+      ],
+      "compare": [],
+      "statement_line": 81,
+      "topic": "problems/t03-rule-cost/README.md",
+      "review": {
+        "pages": [
+          9
+        ],
+        "source": "review/main.tex#L215",
+        "index_line": 14
+      }
+    },
+    {
+      "id": "T04a",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "在 T04 界下，空集和单点均失败时，成功对的图恰为可用 $\\omega(m)$ 色着色的图。$\\omega$ 计不同素因子。",
+      "papers": [
+        "C03"
+      ],
+      "read_with": [
+        "C01"
+      ],
+      "compare": [],
+      "statement_line": 154,
+      "topic": "problems/t03-rule-cost/README.md",
+      "review": {
+        "pages": [
+          9
+        ],
+        "source": "review/main.tex#L215",
+        "index_line": 15
+      }
+    },
+    {
+      "id": "T05",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "保持大素数限制，给定有成功集且单点均失败的向上封闭表。最少 $\\omega(m)$ 等于对许可底图取极大连通失败集冲突图染色数的最小值。附最小目标数值。",
+      "papers": [
+        "C04"
+      ],
+      "read_with": [
+        "C03",
+        "C01"
+      ],
+      "compare": [
+        "C11"
+      ],
+      "statement_line": 36,
+      "topic": "problems/t03-rule-cost/README.md",
+      "review": {
+        "pages": [
+          9
+        ],
+        "source": "review/main.tex#L215",
+        "index_line": 16
+      }
+    },
+    {
+      "id": "U15",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "门槛 $|P|\\ge k$，$r=k-1$ 固定时，最低成本为 $\\binom Nr-N(2^{r-1}-1)/r+O_k(1)$。含取等情形、余数修正与有限搜索。另查最小点割计数的关系。",
+      "papers": [
+        "C04"
+      ],
+      "read_with": [
+        "C03"
+      ],
+      "compare": [],
+      "topic": "problems/t03-rule-cost/README.md",
+      "review": {
+        "pages": [
+          9
+        ],
+        "source": "review/main.tex#L217-L220",
+        "index_line": 69
+      }
+    },
+    {
+      "id": "T06",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "全部有限输入的普遍推断可在固定 $\\operatorname{lcm}B$ 维的复空间用同构分块和中心元行列式实现。作用可随目标和规则变化。给定相应推断闭合的有限非空表 $S$ 时最小环境维数为 $\\operatorname{lcm}S$。",
+      "papers": [
+        "C05"
+      ],
+      "read_with": [
+        "C01"
+      ],
+      "compare": [],
+      "statement_line": 37,
+      "topic": "problems/t01-root-implications/README.md",
+      "review": {
+        "pages": [
+          9
+        ],
+        "source": "review/main.tex#L222",
+        "index_line": 17
+      }
+    },
+    {
+      "id": "T07",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "两种指定的闭路与矩阵模型中，给定 $b_i\\ge2$，对非空有限次数集 $F$ 且 $1\\notin F$，联合要求的解类都由 $\\{i:\\operatorname{lcm}F\\mid b_i\\}$ 索引，遗忘要求对应包含。单项类数可反演来源重数。附一般化失败例。",
+      "papers": [
+        "C06"
+      ],
+      "read_with": [
+        "C02",
+        "C05"
+      ],
+      "compare": [],
+      "statement_line": 41,
+      "topic": "problems/t02-loop-roots/README.md",
+      "review": {
+        "pages": [
+          9
+        ],
+        "source": "review/main.tex#L222",
+        "index_line": 18
+      }
+    },
+    {
+      "id": "T08",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "每张有限支撑、各层有限、1 层单点的整除偏序反变集合图表，都能由有限至多二维 CW 复形中一条嵌入圆的根共轭类及降幂实现。基本群无挠，圆代表无限阶中心元。给出相容选择、同调表和共同代表的补充结论。",
+      "papers": [
+        "C07"
+      ],
+      "read_with": [
+        "C02",
+        "C06"
+      ],
+      "compare": [],
+      "statement_line": 44,
+      "topic": "problems/t02-loop-roots/README.md",
+      "review": {
+        "pages": [
+          7
+        ],
+        "source": "review/main.tex#L165",
+        "index_line": 19
+      }
+    },
+    {
+      "id": "T09",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "分类核心与 Bridson–Piwek 重合。无挠群 $G$，无限阶中心元 $h$，$Q=G/\\langle h\\rangle$ 有限生成虚自由。根类图表与各点非负整数标记分类 $(G,h)$，标记由中心化子秩反演。附图表同构提升与两种秩最小化。",
+      "papers": [
+        "C09"
+      ],
+      "read_with": [
+        "C07"
+      ],
+      "compare": [],
+      "statement_line": 15,
+      "topic": "problems/t09-marked-groups/README.md",
+      "review": {
+        "pages": [
+          7
+        ],
+        "source": "review/main.tex#L167",
+        "index_line": 20
+      }
+    },
+    {
+      "id": "T10",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "T09 类内固定有限非空约数封闭表 $D$，令 $M$ 为整除极大元，$L=\\operatorname{lcm}M$。以 $Q$ 中指数 $L$ 的自由子群秩为成本，最小值为 $1-\\sum_{a\\in M}L/a$ 加 $M$ 上权 $L/\\gcd(a,b)$ 的最小生成树费用。所有最优实现均来自这样的树。",
+      "papers": [
+        "C10"
+      ],
+      "read_with": [
+        "C09"
+      ],
+      "compare": [],
+      "statement_line": 15,
+      "topic": "problems/t10-optimal-types/README.md",
+      "review": {
+        "pages": [
+          7
+        ],
+        "source": "review/main.tex#L169-L173",
+        "index_line": 21
+      }
+    },
+    {
+      "id": "T10a",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "存在每次恰一类根的最低成本实现，当且仅当有一棵树使每个 $n\\in D$ 在 $M$ 中的所有倍数诱导连通子树，等价于每棵最小费用树都满足。",
+      "papers": [
+        "C10"
+      ],
+      "read_with": [
+        "C09"
+      ],
+      "compare": [],
+      "statement_line": 53,
+      "topic": "problems/t10-optimal-types/README.md",
+      "review": {
+        "pages": [
+          7
+        ],
+        "source": "review/main.tex#L169-L173",
+        "index_line": 22
+      }
+    },
+    {
+      "id": "T11",
+      "group": "C　开根次数、相容性和实现代价",
+      "claim": "撤去素数大小限制，预定非空有限 $U$。同一目标仅需且至少需两个不同素因子即可逐表配 $B$，实现任意空集失败、有成功集的向上封闭族。另证图的含边判据在两素因子限制下最坏最小 $m$ 为 $\\Theta(N\\log N)$，此处位置素数可选。",
+      "papers": [
+        "C11"
+      ],
+      "read_with": [
+        "C01",
+        "C03",
+        "C04"
+      ],
+      "compare": [],
+      "statement_line": 7,
+      "topic": "problems/t03-rule-cost/README.md",
+      "review": {
+        "pages": [
+          9
+        ],
+        "source": "review/main.tex#L213",
+        "index_line": 23
+      }
+    },
+    {
+      "id": "T12",
+      "group": "D　给定计数后的全部实现",
+      "claim": "最优类数按 Kruskal 各合并层相乘。每层涉及 $k$ 个旧块，相关倍数在各块内的旧分量数为 $s_i$，该层因子为 $(1+\\sum_i(s_i-1))^{k-2}\\prod_i s_i$。附唯一性、每类对应的树数、三种同构计数的一致性和算法。",
+      "papers": [
+        "D01"
+      ],
+      "read_with": [
+        "C10",
+        "C09"
+      ],
+      "compare": [
+        "D07"
+      ],
+      "statement_line": 68,
+      "topic": "problems/t10-optimal-types/README.md",
+      "review": {
+        "pages": [
+          7
+        ],
+        "source": "review/main.tex#L175-L177",
+        "index_line": 24
+      }
+    },
+    {
+      "id": "T13",
+      "group": "D　给定计数后的全部实现",
+      "claim": "固定 $|M|=m$，$\\max A(M)=\\lfloor m/2\\rfloor!\\lfloor(m-1)/2\\rfloor!$。附实现、合并顺序的取等限制和匹配归纳。",
+      "papers": [
+        "D02"
+      ],
+      "read_with": [
+        "D01",
+        "C10"
+      ],
+      "compare": [
+        "D07"
+      ],
+      "statement_line": 5,
+      "topic": "problems/t10-optimal-types/README.md",
+      "review": {
+        "pages": [
+          7
+        ],
+        "source": "review/main.tex#L175-L177",
+        "index_line": 25
+      }
+    },
+    {
+      "id": "T14",
+      "group": "D　给定计数后的全部实现",
+      "claim": "给定 $t\\ge1$ 及任意界 $B$，有一串逐项有限的 $f_n$ 在所有群中恰由 $t$ 个同构类型实现。它们的 $a_n$ 在 $n\\le B$ 全同而整串两两不同。当 $t\\ge2$ 时，在 $B<N<r<q<p_1<\\cdots<p_t<2N$ 的奇素数构造中（群的呈示见 T15），$i<j$ 的首次差异恰在 $p_i$。附从自由子群计数恢复群图数据及有限截断界。",
+      "papers": [
+        "D03"
+      ],
+      "read_with": [],
+      "compare": [
+        "D07"
+      ],
+      "statement_line": 16,
+      "topic": "problems/t14-counting-fibres/README.md",
+      "review": {
+        "pages": [
+          8
+        ],
+        "source": "review/main.tex#L183-L192",
+        "index_line": 26
+      }
+    },
+    {
+      "id": "T15",
+      "group": "D　给定计数后的全部实现",
+      "claim": "固定 $t\\ge2$，奇素数 $r<p_1<\\dots<p_t$ 同在某二倍区间，另取不同奇素数 $q>r$ 且 $q\\not\\equiv1\\bmod r$。令 $Q_i$ 由阶为 $p_j,r,q$ 的 $y_j,u_j,z$ 生成（$1\\le j\\le t$），只加 $y_j$ 两两交换、各 $y_j$ 与 $u_j$ 交换、$z$ 与 $u_i$ 交换的关系。对 $Q_i$，$\\log a_n=((t-1)(1-1/r)+1-1/q-1/p_i)n\\log n+O_{Q_i}(n)$。",
+      "papers": [
+        "D04"
+      ],
+      "read_with": [
+        "D03",
+        "E08"
+      ],
+      "compare": [
+        "D07",
+        "E01"
+      ],
+      "statement_line": 11,
+      "topic": "problems/t14-counting-fibres/README.md",
+      "review": {
+        "pages": [
+          8
+        ],
+        "source": "review/main.tex#L187-L194",
+        "index_line": 27
+      }
+    },
+    {
+      "id": "T16",
+      "group": "D　给定计数后的全部实现",
+      "claim": "固定 T15 中除 $q$ 外的参数，对充分大的允许素数 $q$，全部 $t$ 个实现在 $n=q$ 同时两两分开，此前相同。首次差异是最小自由指数 $L=rq\\prod p_i$ 的固定正比例，增长系数差不随 $q$ 变化。",
+      "papers": [
+        "D04"
+      ],
+      "read_with": [
+        "D03"
+      ],
+      "compare": [
+        "D07"
+      ],
+      "statement_line": 20,
+      "topic": "problems/t14-counting-fibres/README.md",
+      "review": {
+        "pages": [
+          8
+        ],
+        "source": "review/main.tex#L187-L194",
+        "index_line": 28
+      }
+    },
+    {
+      "id": "T17",
+      "group": "D　给定计数后的全部实现",
+      "claim": "在 T14 的 $N<r<q<p_1<\\cdots<p_t<2N$ 版本，对 $i<j$，能区别 $Q_i,Q_j$ 的抽象有限商的最小忠实作用次数至少 $2p_i$。附阶下界和区分商显式上界。比较商的存在性，忽略满射重数。",
+      "papers": [
+        "D05"
+      ],
+      "read_with": [
+        "D03"
+      ],
+      "compare": [
+        "D07"
+      ],
+      "statement_line": 7,
+      "topic": "problems/t14-counting-fibres/README.md",
+      "review": {
+        "pages": [
+          8
+        ],
+        "source": "review/main.tex#L196",
+        "index_line": 29
+      }
+    },
+    {
+      "id": "T18",
+      "group": "D　给定计数后的全部实现",
+      "claim": "指定 $M$ 后，所有最小费用树的商群有相同的整串 $f_n$。可恢复 $M$ 和各次根类数。若每个极大元阶上的有限群必为循环群，则在所有群中恰有 $A(M)$ 个同构类实现。附带基点覆盖解释。",
+      "papers": [
+        "D06"
+      ],
+      "read_with": [
+        "D01",
+        "D02",
+        "D03",
+        "C10"
+      ],
+      "compare": [
+        "D07"
+      ],
+      "statement_line": 9,
+      "topic": "problems/t10-optimal-types/README.md",
+      "review": {
+        "pages": [
+          7
+        ],
+        "source": "review/main.tex#L179",
+        "index_line": 30
+      }
+    },
+    {
+      "id": "T19",
+      "group": "E　普通子群增长",
+      "claim": "弦图上顶点群为非平凡有限群。对诱导不交团的顶点子集最大化各团 $1-1/\\prod_{v\\in C}|F_v|$ 之和，得 $\\gamma$。图积满足 $\\log h_n=\\gamma n\\log n+O(n)$，图非完全时 $\\log a_n=(\\gamma-1)n\\log n+O(n)$。",
+      "papers": [
+        "E01"
+      ],
+      "read_with": [],
+      "compare": [
+        "E08"
+      ],
+      "statement_line": 18,
+      "topic": "problems/t19-chordal-graphs/README.md",
+      "review": {
+        "pages": [
+          2,
+          12
+        ],
+        "source": "review/main.tex#L70",
+        "index_line": 31
+      }
+    },
+    {
+      "id": "T20",
+      "group": "E　普通子群增长",
+      "claim": "无限有限生成虚自由群满足 $\\mu=-\\chi$ 当且仅当每个非单位挠元的中心化子都虚循环，等价于对任何素数 $p$ 都不含 $C_p\\times F_2$，其中 $F_2$ 为二生成元自由群。附严格差的下界和传递作用极值公式。",
+      "papers": [
+        "E02"
+      ],
+      "read_with": [],
+      "compare": [
+        "E08"
+      ],
+      "statement_line": 20,
+      "topic": "problems/t20-euler-equality/README.md",
+      "review": {
+        "pages": [
+          2
+        ],
+        "source": "review/main.tex#L52-L68",
+        "index_line": 32
+      }
+    },
+    {
+      "id": "T21",
+      "group": "E　普通子群增长",
+      "claim": "对每个无限有限生成虚自由群，所有充分大 $n$ 均有 $a_n>0$ 且 $\\log a_n=\\mu n\\log n+O_G(n)$。不限制 $n$ 在某个等差数列。",
+      "papers": [
+        "E03"
+      ],
+      "read_with": [
+        "E02"
+      ],
+      "compare": [
+        "E08"
+      ],
+      "statement_line": 5,
+      "topic": "problems/t21-all-indices/README.md",
+      "review": {
+        "pages": [
+          3
+        ],
+        "source": "review/main.tex#L83-L85",
+        "index_line": 33
+      }
+    },
+    {
+      "id": "T22",
+      "group": "E　普通子群增长",
+      "claim": "$b\\ge3$ 个 $V_4$ 沿路径以二阶边群相连，另自由积 $s\\ge0$ 个二阶群。固定所得整串 $f_n$ 后，所有群中可能的 $\\mu$ 恰为 $(b-2+2s+j)/4$，$0\\le j\\le b-2$ 为整数。每个值有代表在 $a_3$ 即可区分。",
+      "papers": [
+        "E04"
+      ],
+      "read_with": [
+        "D03",
+        "E02"
+      ],
+      "compare": [
+        "E08"
+      ],
+      "statement_line": 5,
+      "topic": "problems/t22-growth-spectrum/README.md",
+      "review": {
+        "pages": [
+          8
+        ],
+        "source": "review/main.tex#L198",
+        "index_line": 34
+      }
+    },
+    {
+      "id": "T23",
+      "group": "E　普通子群增长",
+      "claim": "非虚循环、有限生成虚自由群满足 $\\log a_n=\\log H_n+O_G(\\log n)$，且局部作用类型多面体上的极值给出同一精度的公式。随机作用以趋一概率有大小 $>n-J_G$ 的轨道。附虚循环边界。",
+      "papers": [
+        "E05"
+      ],
+      "read_with": [
+        "E02",
+        "E03"
+      ],
+      "compare": [
+        "E08"
+      ],
+      "statement_line": 11,
+      "topic": "problems/t21-all-indices/README.md",
+      "review": {
+        "pages": [
+          3
+        ],
+        "source": "review/main.tex#L87-L89",
+        "index_line": 35
+      }
+    },
+    {
+      "id": "T24",
+      "group": "E　普通子群增长",
+      "claim": "无限有限生成虚自由群有 $\\log a_n=\\mu\\log(n!)+n\\log A+\\sum_r b_r n^r+O_G(\\log n)$，有限个 $0<r<1$ 为有理数，$A>0,b_r$ 为实代数数。论证涉及半代数选择、驻点方程与 Puiseux 展开。",
+      "papers": [
+        "E06"
+      ],
+      "read_with": [
+        "E05",
+        "E03"
+      ],
+      "compare": [
+        "E08"
+      ],
+      "statement_line": 5,
+      "topic": "problems/t21-all-indices/README.md",
+      "review": {
+        "pages": [
+          3
+        ],
+        "source": "review/main.tex#L91-L92",
+        "index_line": 36
+      }
+    },
+    {
+      "id": "T25",
+      "group": "E　普通子群增长",
+      "claim": "在有限树上各顶点群均为有限循环群，且该群图的基本群无限时，$\\mu+1$ 由两两顶点不交的有效候选子树的最大总权重给出。有效性由边像阶和局部互素条件递推。",
+      "papers": [
+        "E07"
+      ],
+      "read_with": [
+        "E04",
+        "E02"
+      ],
+      "compare": [
+        "E08"
+      ],
+      "statement_line": 16,
+      "topic": "problems/t25-local-formulas/README.md",
+      "review": {
+        "pages": [
+          8
+        ],
+        "source": "review/main.tex#L200",
+        "index_line": 37
+      }
+    },
+    {
+      "id": "T26",
+      "group": "E　普通子群增长",
+      "claim": "弦图允许非平凡有限顶点群及有限生成的无限顶点群，后者在所有充分大的 $n$ 满足 $\\log a_n=\\mu_v n\\log n+O(n)$，$\\mu_v\\ge0$。在无限顶点取独立集，删去其闭邻域，对剩余有限顶点用 T19 求权重并加上选中点的 $1+\\mu_v$。最大值给出 $\\log h_n$ 的主系数，图积无限时减一给出 $\\log a_n$ 的主系数。",
+      "papers": [
+        "E07"
+      ],
+      "read_with": [
+        "E01"
+      ],
+      "compare": [
+        "E08"
+      ],
+      "statement_line": 53,
+      "topic": "problems/t25-local-formulas/README.md",
+      "review": {
+        "pages": [
+          8
+        ],
+        "source": "review/main.tex#L200",
+        "index_line": 38
+      }
+    },
+    {
+      "id": "U16",
+      "group": "E　普通子群增长",
+      "claim": "非完全弦图上非平凡有限顶点群的图积有 $\\mu=-\\chi$，当且仅当每一分量是团、缺一边且缺边两端阶均为 2 的团、或全部顶点阶为 2 的路径。另有代入图积的推论。",
+      "papers": [
+        "E07"
+      ],
+      "read_with": [
+        "E01",
+        "E02"
+      ],
+      "compare": [
+        "E08"
+      ],
+      "topic": "problems/t25-local-formulas/README.md",
+      "review": {
+        "pages": [
+          8
+        ],
+        "source": "review/main.tex#L200",
+        "index_line": 70
+      }
+    },
+    {
+      "id": "T27",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "将 $2m$ 个符号配对，取各对之和所张成空间的最小维数 $d$。则 $S(X)=2^d\\mathbb N_{>0}$，最小次数的辛覆盖与取到最小值的不同子空间一一对应。",
+      "papers": [
+        "F01"
+      ],
+      "read_with": [],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 55,
+      "topic": "problems/t27-flat-covers/README.md",
+      "review": {
+        "pages": [
+          10
+        ],
+        "source": "review/main.tex#L226-L231",
+        "index_line": 39
+      }
+    },
+    {
+      "id": "T28",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "可定向时 $d\\le m-1$，各值均能实现。等号等价于没有非空真偶数指标子集的符号和为零。取等时完整群秩为 $2m-2$，最小次数辛覆盖恰有 $(2m-1)!!$ 张。",
+      "papers": [
+        "F01"
+      ],
+      "read_with": [],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 75,
+      "topic": "problems/t27-flat-covers/README.md",
+      "review": {
+        "pages": [
+          10
+        ],
+        "source": "review/main.tex#L233",
+        "index_line": 40
+      }
+    },
+    {
+      "id": "T29",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "存在不可行子群时，首次失败秩 $k$ 等于 $\\sum_i\\alpha_i^{\\otimes j}$ 首个非零阶。该阶张量交错，由秩 $k$ 的成败表恢复。实维数 $N\\ge2^k$，有等号分类及实现。",
+      "papers": [
+        "F02"
+      ],
+      "read_with": [
+        "F01"
+      ],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 15,
+      "topic": "problems/t27-flat-covers/README.md",
+      "review": {
+        "pages": [
+          10
+        ],
+        "source": "review/main.tex#L235-L241",
+        "index_line": 41
+      }
+    },
+    {
+      "id": "T30",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "对坐标子群，任给含空面的向下封闭族，都可恰为中间覆盖允许辛结构的表。附可定向性条件。",
+      "papers": [
+        "F02"
+      ],
+      "read_with": [
+        "F01"
+      ],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 49,
+      "topic": "problems/t27-flat-covers/README.md",
+      "review": {
+        "pages": [
+          10
+        ],
+        "source": "review/main.tex#L237",
+        "index_line": 42
+      }
+    },
+    {
+      "id": "U17",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "若保留全部子群且零子群允许，则对极大允许、极小禁止子群的每个限制符号分别要求偶、奇重数。此二元线性方程组可解当且仅当该向下封闭表可实现。",
+      "papers": [
+        "F02"
+      ],
+      "read_with": [
+        "F01"
+      ],
+      "compare": [
+        "F09"
+      ],
+      "topic": "problems/t27-flat-covers/README.md",
+      "review": {
+        "pages": [
+          10
+        ],
+        "source": "review/main.tex#L237",
+        "index_line": 71
+      }
+    },
+    {
+      "id": "T31",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "在切丛上平行、含幺且保伴随地作用的实全矩阵代数的最大阶数为限制符号重数的最大公因数。总维数可变时，在非空坐标子群预定这些最大阶数 $g_S$ 的充要条件为 $S\\subseteq U\\Rightarrow g_U\\mid g_S$。",
+      "papers": [
+        "F02"
+      ],
+      "read_with": [
+        "F01"
+      ],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 72,
+      "topic": "problems/t27-flat-covers/README.md",
+      "review": {
+        "pages": [
+          10
+        ],
+        "source": "review/main.tex#L239",
+        "index_line": 43
+      }
+    },
+    {
+      "id": "T32",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "$n\\ge r\\ge3$，$\\theta$ 为模 2 次数 $r$ 的稳定上同调运算。取 $\\theta:K(\\mathbb F_2,n+1)\\to K(\\mathbb F_2,n+1+r)$ 的同伦纤维。有限带基点 CW 测试空间以约化上同调跨度计宽，恢复 $\\theta$ 只看逐对象映射类数所需最小宽度为 $r$，还看预合成的像大小则为 $\\lfloor r/2\\rfloor$。更窄时给出整个函子自然同构的反例。",
+      "papers": [
+        "F03"
+      ],
+      "read_with": [],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 17,
+      "topic": "problems/t32-test-width/README.md",
+      "review": {
+        "pages": [
+          6
+        ],
+        "source": "review/main.tex#L160-L161",
+        "index_line": 44
+      }
+    },
+    {
+      "id": "T33",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "紧致单连通、具有平行正交复结构的同维黎曼流形。用 $k$ 个这类结构可能产生的全部归一化迹 Gram 矩阵，恢复不可约 de Rham 因子的复型或四元数型及其实维数多重集。最坏所需 $k=\\Theta(\\sqrt{n/\\log n})$。附在复型总维数相同时的包含与细分判据。",
+      "papers": [
+        "F04"
+      ],
+      "read_with": [],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 16,
+      "topic": "problems/t33-parallel-structures/README.md",
+      "review": {
+        "pages": [
+          6
+        ],
+        "source": "review/main.tex#L151-L158",
+        "index_line": 45
+      }
+    },
+    {
+      "id": "U18",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "单位割距离表的最坏最小支撑为 $\\Theta(k^2\\log k)$，同阶下界可要求整数分解唯一。另有矩阵测量引理和纯四元数型的细分论证。",
+      "papers": [
+        "F04"
+      ],
+      "read_with": [],
+      "compare": [
+        "F09"
+      ],
+      "topic": "problems/t33-parallel-structures/README.md",
+      "standalone": "problems/t33-parallel-structures/cuts.md",
+      "review": {
+        "pages": [
+          6
+        ],
+        "source": "review/main.tex#L158",
+        "index_line": 72
+      }
+    },
+    {
+      "id": "T34",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "待专项复审。有限生成、非虚循环的虚自由群，且每个非单位挠元的中心化子有限。对有限群图表示，$a_n\\sim nH_n(G)\\sim n\\prod_v H_n(A_v)/\\prod_e H_n(E_e)$，无向边各一次。随机作用不传递概率等价于 $n^{-\\mu}$。附常数项、格指数证明与渐近等价类有限性。",
+      "papers": [
+        "F05",
+        "F06"
+      ],
+      "read_with": [
+        "E02",
+        "E05"
+      ],
+      "compare": [
+        "F09",
+        "E08"
+      ],
+      "statement_line": 12,
+      "topic": "problems/t34-exact-asymptotics/README.md",
+      "review": {
+        "pages": [
+          4,
+          12
+        ],
+        "source": "review/main.tex#L95-L121",
+        "index_line": 46
+      }
+    },
+    {
+      "id": "T35",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "任给有限正奇数清单 $\\mathcal D$，有可定向闭平直流形使 $S(X)=2\\mathbb N_{>0}\\cup\\bigcup_{d\\in\\mathcal D}d\\mathbb N_{>0}$。含空清单及含 1 的情形。",
+      "papers": [
+        "F07"
+      ],
+      "read_with": [
+        "F01"
+      ],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 7,
+      "topic": "problems/t35-odd-covers/README.md",
+      "review": {
+        "pages": [
+          5,
+          12
+        ],
+        "source": "review/main.tex#L125-L127",
+        "index_line": 47
+      }
+    },
+    {
+      "id": "T36",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "将 T35 清单约为非空整除反链且不含 1，置 $M=\\operatorname{lcm}\\mathcal D$。对 $M$ 的每个极大不在表中之约数 $b$，令 $q_b=\\prod_{p\\mid M:v_p(b)<v_p(M)}p^{v_p(b)+1}$，$F=\\sum_b\\varphi(q_b)$。二面体完整群下最小实维为 $F+2$ 或 $F+4$，分别对应 $F\\bmod4=2,0$。含旋转阶为偶数的扩展。",
+      "papers": [
+        "F07"
+      ],
+      "read_with": [
+        "F01"
+      ],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 15,
+      "topic": "problems/t35-odd-covers/README.md",
+      "review": {
+        "pages": [
+          5,
+          12
+        ],
+        "source": "review/main.tex#L125-L127",
+        "index_line": 48
+      }
+    },
+    {
+      "id": "U19",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "给出八维例子，本身无辛结构而每张连通有限覆盖的第一 Betti 数均偶。另有奇生成元 27 的十六维非二面体实现，二面体下最少二十维。",
+      "papers": [
+        "F07"
+      ],
+      "read_with": [
+        "F01"
+      ],
+      "compare": [
+        "F09"
+      ],
+      "topic": "problems/t35-odd-covers/README.md",
+      "review": {
+        "pages": [
+          5
+        ],
+        "source": "review/main.tex#L125-L127",
+        "index_line": 73
+      }
+    },
+    {
+      "id": "T37",
+      "group": "F　覆盖、上同调、平行结构及计数",
+      "claim": "$S(X)=2\\mathbb N_{>0}\\cup p^e\\mathbb N_{>0}$，$p$ 为奇素数，$e\\ge1$。不限制完整群时最低实维数 $D(p,e)$ 满足 $e(p-1)^2/p\\le D(p,e)\\le ep+O(e)$，一致为 $\\Theta(ep)$。与 T36 的 $\\varphi(p^e)+O(1)$ 对比。附带奇偶修正的显式上界。",
+      "papers": [
+        "F08"
+      ],
+      "read_with": [
+        "F07"
+      ],
+      "compare": [
+        "F09"
+      ],
+      "statement_line": 11,
+      "topic": "problems/t35-odd-covers/README.md",
+      "review": {
+        "pages": [
+          5,
+          12
+        ],
+        "source": "review/main.tex#L129-L147",
+        "index_line": 49
+      }
+    }
+  ],
+  "documents": {
+    "A01": {
+      "path": "problems/u01-operations/A01.md",
+      "title": "从数字能倒推什么？",
+      "sections": [
+        {
+          "title": "一　看见 4 的时候，能断言 2 也在吗？",
+          "line": 5
+        },
+        {
+          "title": "二　给我一个有限集，我能否让它出现？",
+          "line": 35
+        },
+        {
+          "title": "允许选择代数，问题始终固定为“有哪些不可约表示维数”",
+          "line": 37
+        },
+        {
+          "title": "允许选择连通 CW 复形，问题始终固定为“有哪些连通有限覆盖层数”",
+          "line": 59
+        },
+        {
+          "title": "三　只给运算两条等式，能得到多强的统一结论？",
+          "line": 80
+        },
+        {
+          "title": "不看空间的推理",
+          "line": 90
+        },
+        {
+          "title": "反过来，任意挑一些素数都能实现吗？",
+          "line": 113
+        },
+        {
+          "title": "四　先不决定“统一”应该长什么样",
+          "line": 169
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1201.0557",
+        "https://arxiv.org/abs/0907.5495",
+        "https://arxiv.org/abs/1202.3245"
+      ],
+      "lines": 196,
+      "chars": 6327,
+      "original": "original/papers/A01.md"
+    },
+    "A02": {
+      "path": "problems/u01-operations/A02.md",
+      "title": "一个起点究竟值几步？",
+      "sections": [
+        {
+          "title": "从一个容易忽略的相同之处开始",
+          "line": 3
+        },
+        {
+          "title": "为什么这两个问法有资格叫作同一个数？",
+          "line": 28
+        },
+        {
+          "title": "让它跨出线性空间",
+          "line": 50
+        },
+        {
+          "title": "两份同步实验的反向结论",
+          "line": 58
+        },
+        {
+          "title": "最小的非线性反驳",
+          "line": 72
+        },
+        {
+          "title": "还没有说完的地方",
+          "line": 86
+        }
+      ],
+      "urls": [],
+      "lines": 90,
+      "chars": 3906,
+      "original": "original/papers/A02.md"
+    },
+    "A03": {
+      "path": "problems/u01-operations/A03.md",
+      "title": "从读数到选择与有限观察",
+      "sections": [
+        {
+          "title": "A　如果不规定答案必须是自然数",
+          "line": 3
+        },
+        {
+          "title": "B　在什么情况下，观察只允许我们报出一个集合？",
+          "line": 32
+        },
+        {
+          "title": "C　相同的成立集与不同的等变选择",
+          "line": 48
+        },
+        {
+          "title": "D　保留有限集合本身",
+          "line": 63
+        },
+        {
+          "title": "D1　还是复平面，这次连“两份”也不够精确",
+          "line": 69
+        },
+        {
+          "title": "D2　把这个问题带到灯光实验",
+          "line": 80
+        },
+        {
+          "title": "D3　暂用的记录方式",
+          "line": 86
+        },
+        {
+          "title": "附记　一条仍值得保留的整数来源",
+          "line": 109
+        }
+      ],
+      "urls": [],
+      "lines": 111,
+      "chars": 4662,
+      "original": "original/papers/A03.md"
+    },
+    "B01": {
+      "path": "problems/u07-examples/B01.md",
+      "title": "从成立集回到动作",
+      "sections": [
+        {
+          "title": "一　同样的数字能否使用同样的推理？",
+          "line": 5
+        },
+        {
+          "title": "二　把同一操作放在不同语言里",
+          "line": 24
+        },
+        {
+          "title": "三　先研究允许怎样拼，哪些数会被强迫出现",
+          "line": 45
+        },
+        {
+          "title": "算一个带缺口的无穷集合",
+          "line": 60
+        },
+        {
+          "title": "四　四条可检验的推断思路",
+          "line": 72
+        },
+        {
+          "title": "核对入口",
+          "line": 79
+        }
+      ],
+      "urls": [
+        "https://pi.math.cornell.edu/~hatcher/AT/ATch2.pdf",
+        "https://arxiv.org/abs/math/0105155",
+        "https://www.math.uchicago.edu/~lawler/srwbook.pdf",
+        "https://arxiv.org/abs/1409.3820",
+        "https://www.cs.cmu.edu/~venkatg/teaching/ITCS-spr2013/notes/lect-jan17.pdf"
+      ],
+      "lines": 85,
+      "chars": 4453,
+      "original": "original/papers/B01.md"
+    },
+    "B02": {
+      "path": "problems/u08-four-problems/B02.md",
+      "title": "四道题目",
+      "sections": [
+        {
+          "title": "A1",
+          "line": 3
+        },
+        {
+          "title": "A2",
+          "line": 13
+        },
+        {
+          "title": "B1",
+          "line": 29
+        },
+        {
+          "title": "B2",
+          "line": 35
+        }
+      ],
+      "urls": [],
+      "lines": 39,
+      "chars": 882,
+      "original": "original/papers/B02.md"
+    },
+    "B03": {
+      "path": "problems/u08-four-problems/B03.md",
+      "title": "四题解答一　从操作寻找必要条件",
+      "sections": [
+        {
+          "title": "A1　六维空间里的等角直线",
+          "line": 5
+        },
+        {
+          "title": "A2　把无穷多频率还原为有限集合",
+          "line": 60
+        },
+        {
+          "title": "B1　轨道上可同时避开碰撞的时刻",
+          "line": 93
+        },
+        {
+          "title": "B2　两副牌的和分布",
+          "line": 128
+        }
+      ],
+      "urls": [],
+      "lines": 165,
+      "chars": 4983,
+      "original": "original/papers/B03.md"
+    },
+    "B04": {
+      "path": "problems/u08-four-problems/B04.md",
+      "title": "四题解答二　直接证明与分圆多项式附证",
+      "sections": [
+        {
+          "title": "A1",
+          "line": 5
+        },
+        {
+          "title": "必要性",
+          "line": 13
+        },
+        {
+          "title": "充分性",
+          "line": 50
+        },
+        {
+          "title": "A2",
+          "line": 58
+        },
+        {
+          "title": "必要性",
+          "line": 66
+        },
+        {
+          "title": "充分性",
+          "line": 101
+        },
+        {
+          "title": "B1",
+          "line": 105
+        },
+        {
+          "title": "充分性",
+          "line": 113
+        },
+        {
+          "title": "必要性",
+          "line": 123
+        },
+        {
+          "title": "B2",
+          "line": 149
+        },
+        {
+          "title": "等价改写",
+          "line": 157
+        },
+        {
+          "title": "必要性",
+          "line": 175
+        },
+        {
+          "title": "充分性",
+          "line": 192
+        },
+        {
+          "title": "附证　分圆多项式的不可约性",
+          "line": 204
+        }
+      ],
+      "urls": [],
+      "lines": 216,
+      "chars": 7124,
+      "original": "original/papers/B04.md"
+    },
+    "B05": {
+      "path": "problems/u08-four-problems/B05.md",
+      "title": "第三组解答　等角直线与平移消去",
+      "sections": [
+        {
+          "title": "A1",
+          "line": 3
+        },
+        {
+          "title": "必要性",
+          "line": 9
+        },
+        {
+          "title": "充分性",
+          "line": 35
+        },
+        {
+          "title": "A2",
+          "line": 52
+        },
+        {
+          "title": "必要性",
+          "line": 58
+        },
+        {
+          "title": "充分性",
+          "line": 88
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/abs/math/9511209"
+      ],
+      "lines": 92,
+      "chars": 3341,
+      "original": "original/papers/B05.md"
+    },
+    "B06": {
+      "path": "problems/u08-four-problems/B06.md",
+      "title": "第三组解答　共同避碰与抽牌分布",
+      "sections": [
+        {
+          "title": "B1",
+          "line": 3
+        },
+        {
+          "title": "构造",
+          "line": 9
+        },
+        {
+          "title": "排除",
+          "line": 19
+        },
+        {
+          "title": "B2",
+          "line": 47
+        },
+        {
+          "title": "把分布写成恒等式",
+          "line": 53
+        },
+        {
+          "title": "构造",
+          "line": 71
+        },
+        {
+          "title": "排除素数幂",
+          "line": 81
+        }
+      ],
+      "urls": [],
+      "lines": 106,
+      "chars": 3208,
+      "original": "original/papers/B06.md"
+    },
+    "B07": {
+      "path": "problems/u08-four-problems/B07.md",
+      "title": "四题的解法比较与插值引理",
+      "sections": [
+        {
+          "title": "真正迁移出去的一步",
+          "line": 14
+        },
+        {
+          "title": "补证一　为什么九条线不行",
+          "line": 23
+        },
+        {
+          "title": "补证二　不展开 Fourier 级数也能完成分组",
+          "line": 36
+        },
+        {
+          "title": "补证三　用有限差分提取轨道障碍",
+          "line": 49
+        }
+      ],
+      "urls": [],
+      "lines": 63,
+      "chars": 2537,
+      "original": "original/papers/B07.md"
+    },
+    "B08": {
+      "path": "problems/u08-four-problems/B08.md",
+      "title": "移动一个分圆因子的构造与四题文献",
+      "sections": [
+        {
+          "title": "B2 的另一种构造",
+          "line": 3
+        },
+        {
+          "title": "四题的有限核对范围",
+          "line": 14
+        },
+        {
+          "title": "已核对的学术来源及关系",
+          "line": 24
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1504.00253",
+        "https://arxiv.org/abs/math/9511209",
+        "https://arxiv.org/abs/2109.08083",
+        "https://arxiv.org/pdf/2606.22221",
+        "https://www.cs.cmu.edu/~venkatg/teaching/ITCS-spr2013/notes/lect-jan17.pdf",
+        "https://arxiv.org/pdf/2205.10614#page=8",
+        "https://doi.org/10.1109/TIT.2017.2779121",
+        "https://arxiv.org/abs/1904.05813"
+      ],
+      "lines": 31,
+      "chars": 1875,
+      "original": "original/papers/B08.md"
+    },
+    "B09": {
+      "path": "problems/u12-orbits/B09.md",
+      "title": "同一套时刻，三种“能做到”",
+      "sections": [
+        {
+          "title": "1　我先给出想排除的素数，能倒造时刻吗？",
+          "line": 5
+        },
+        {
+          "title": "2　两份成立集完全相同，还可能有何不同？",
+          "line": 38
+        },
+        {
+          "title": "3　把每个长度上所有线性解都记住，够吗？",
+          "line": 57
+        },
+        {
+          "title": "4　三种不同的存在性",
+          "line": 77
+        }
+      ],
+      "urls": [],
+      "lines": 85,
+      "chars": 2971,
+      "original": "original/papers/B09.md"
+    },
+    "B10": {
+      "path": "problems/u12-orbits/B10.md",
+      "title": "两个位置合起来才能看见的差异，能有多少处？",
+      "sections": [
+        {
+          "title": "1　一个可以拿纸条试的游戏",
+          "line": 5
+        },
+        {
+          "title": "2　明确“多看见多少”",
+          "line": 17
+        },
+        {
+          "title": "3　上界为何对非线性、非交换操作也成立？",
+          "line": 56
+        },
+        {
+          "title": "4　反方向如何把预算花完？",
+          "line": 81
+        },
+        {
+          "title": "5　这个证明和起初的问题有什么关系？",
+          "line": 103
+        },
+        {
+          "title": "6　一个缺口确实存在　16 缩到 8",
+          "line": 109
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/2205.10614#page=8",
+        "https://doi.org/10.1109/TIT.2017.2779121",
+        "https://arxiv.org/abs/1904.05813"
+      ],
+      "lines": 127,
+      "chars": 5461,
+      "original": "original/papers/B10.md"
+    },
+    "B11": {
+      "path": "problems/u12-orbits/B11.md",
+      "title": "同样四个位置、同样三对，为什么一张图行，另一张不行？",
+      "sections": [
+        {
+          "title": "先玩四盏灯",
+          "line": 5
+        },
+        {
+          "title": "所有可能的图",
+          "line": 20
+        },
+        {
+          "title": "放开每处的读数容量，限制就消失了",
+          "line": 36
+        },
+        {
+          "title": "甚至可以事先指定哪些有限部分能看出差别",
+          "line": 42
+        }
+      ],
+      "urls": [
+        "https://www.cs.bgu.ac.il/~beimel/Papers/Survey.pdf"
+      ],
+      "lines": 54,
+      "chars": 2400,
+      "original": "original/papers/B11.md"
+    },
+    "C01": {
+      "path": "problems/t01-root-implications/C01.md",
+      "title": "可重复次数　从成立集到普遍构造",
+      "sections": [
+        {
+          "title": "1. 问题",
+          "line": 5
+        },
+        {
+          "title": "一条最小试算",
+          "line": 23
+        },
+        {
+          "title": "2. 三种必然推论",
+          "line": 35
+        },
+        {
+          "title": "3. 指定哪些倍数能认回原件",
+          "line": 60
+        },
+        {
+          "title": "4. 群情形",
+          "line": 110
+        },
+        {
+          "title": "5. 哪些一般操作问题也能用这个逻辑？",
+          "line": 136
+        },
+        {
+          "title": "6. 最初问题的可检验读法",
+          "line": 144
+        }
+      ],
+      "urls": [],
+      "lines": 146,
+      "chars": 4388,
+      "original": "original/papers/C01.md"
+    },
+    "C02": {
+      "path": "problems/t02-loop-roots/C02.md",
+      "title": "同一条闭路的三张次数表",
+      "sections": [
+        {
+          "title": "一条闭路能有多不一样？",
+          "line": 5
+        },
+        {
+          "title": "1. 定义和答案",
+          "line": 11
+        },
+        {
+          "title": "必要性",
+          "line": 34
+        },
+        {
+          "title": "2. 充分性　把两种额外自由分别加入",
+          "line": 40
+        },
+        {
+          "title": "3. 哪个维度第一次容许这种分离？",
+          "line": 89
+        },
+        {
+          "title": "4. 不把位置忘成个数",
+          "line": 97
+        },
+        {
+          "title": "5. 文献边界",
+          "line": 112
+        }
+      ],
+      "urls": [
+        "https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf",
+        "https://pi.math.cornell.edu/~hatcher/AT/ATch2.pdf",
+        "https://arxiv.org/abs/1107.1489"
+      ],
+      "lines": 116,
+      "chars": 4994,
+      "original": "original/papers/C02.md"
+    },
+    "C03": {
+      "path": "problems/t03-rule-cost/C03.md",
+      "title": "能不能指定究竟要用哪几条操作规则？",
+      "sections": [
+        {
+          "title": "1. 可允许的规则",
+          "line": 5
+        },
+        {
+          "title": "2. 允许改变目标时能实现任意向上封闭族",
+          "line": 34
+        },
+        {
+          "title": "3. 把目标钉住　一个带标记的图判据",
+          "line": 66
+        },
+        {
+          "title": "必要性不要求素数大",
+          "line": 96
+        },
+        {
+          "title": "充分性给出实际拼法",
+          "line": 102
+        },
+        {
+          "title": "为什么要写数值条件？",
+          "line": 134
+        },
+        {
+          "title": "4. 哪些图可以实现？",
+          "line": 144
+        },
+        {
+          "title": "5. 只看边还会漏掉什么？",
+          "line": 162
+        },
+        {
+          "title": "6. 两个仍可追问的问题",
+          "line": 179
+        }
+      ],
+      "urls": [],
+      "lines": 186,
+      "chars": 5925,
+      "original": "original/papers/C03.md"
+    },
+    "C04": {
+      "path": "problems/t03-rule-cost/C04.md",
+      "title": "从成功集合反推最少需要几种素因子",
+      "sections": [
+        {
+          "title": "1. 要解释的是整张表",
+          "line": 5
+        },
+        {
+          "title": "例　任意三个足够，任意两个不够",
+          "line": 17
+        },
+        {
+          "title": "2. 一般逆向定理",
+          "line": 27
+        },
+        {
+          "title": "3. 只给定一个门槛",
+          "line": 52
+        },
+        {
+          "title": "4. 固定门槛，位置数不断增大",
+          "line": 76
+        },
+        {
+          "title": "5. 对每个固定门槛，还能把无限问题压到有限枚举",
+          "line": 97
+        },
+        {
+          "title": "6. 可复核范围",
+          "line": 121
+        }
+      ],
+      "urls": [],
+      "lines": 139,
+      "chars": 5600,
+      "original": "original/papers/C04.md"
+    },
+    "C05": {
+      "path": "problems/t01-root-implications/C05.md",
+      "title": "把普遍推论放进一间固定维数的复向量空间",
+      "sections": [
+        {
+          "title": "1. 先算三十维",
+          "line": 5
+        },
+        {
+          "title": "2. 全部有限输入的线性实现",
+          "line": 27
+        },
+        {
+          "title": "3. 反过来规定整张表和最小维数",
+          "line": 63
+        },
+        {
+          "title": "4. 为什么值得从两个方向各做一次",
+          "line": 85
+        }
+      ],
+      "urls": [
+        "https://math.mit.edu/~etingof/replect.pdf"
+      ],
+      "lines": 93,
+      "chars": 3702,
+      "original": "original/papers/C05.md"
+    },
+    "C06": {
+      "path": "problems/t02-loop-roots/C06.md",
+      "title": "两种理论中，连“有哪些做法”都能一起保留吗？",
+      "sections": [
+        {
+          "title": "1. 一个无法从真假表分辨的实验",
+          "line": 5
+        },
+        {
+          "title": "2. 两边各算什么",
+          "line": 21
+        },
+        {
+          "title": "证明",
+          "line": 49
+        },
+        {
+          "title": "3. 反演　只数单个要求有几类解，能复原什么？",
+          "line": 59
+        },
+        {
+          "title": "4. 哪里还没有被统一",
+          "line": 80
+        }
+      ],
+      "urls": [],
+      "lines": 87,
+      "chars": 3257,
+      "original": "original/papers/C06.md"
+    },
+    "C07": {
+      "path": "problems/t02-loop-roots/C07.md",
+      "title": "任意有限的开根图表，都能从一条闭路读出来",
+      "sections": [
+        {
+          "title": "1. 先给一个反例",
+          "line": 5
+        },
+        {
+          "title": "2. 完整的数据",
+          "line": 19
+        },
+        {
+          "title": "3. 先画一张有限图，再把它做成空间",
+          "line": 54
+        },
+        {
+          "title": "4. 为什么不会冒出多余的根或意外的合并？",
+          "line": 68
+        },
+        {
+          "title": "5. 这张图表还能判断指定的选择能否一起做",
+          "line": 86
+        },
+        {
+          "title": "6. 逐点表与同调表也可以一并指定",
+          "line": 106
+        },
+        {
+          "title": "7. 留下的判断",
+          "line": 126
+        },
+        {
+          "title": "8. 数学依据与优先权范围",
+          "line": 132
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/1307.8297#page=26",
+        "https://arxiv.org/pdf/2006.08876#page=5",
+        "https://msp.org/ant/2007/1-1/ant-v1-n1-p02-s.pdf"
+      ],
+      "lines": 138,
+      "chars": 5423,
+      "original": "original/papers/C07.md"
+    },
+    "C08": {
+      "path": "problems/u07-examples/C08.md",
+      "title": "继续取样　同一个 n，究竟在重复什么",
+      "sections": [
+        {
+          "title": "一、固定对象，问它能否是 n 份相同对象",
+          "line": 5
+        },
+        {
+          "title": "二、同样叫开根，机制可以换掉",
+          "line": 22
+        },
+        {
+          "title": "三、如何判断两条理论之间到底搬过去了什么",
+          "line": 49
+        },
+        {
+          "title": "一并记录的文献线索",
+          "line": 59
+        }
+      ],
+      "urls": [
+        "https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf",
+        "https://arxiv.org/pdf/1306.5724#page=12",
+        "https://arxiv.org/pdf/1004.5308#page=10",
+        "https://arxiv.org/abs/1908.09227"
+      ],
+      "lines": 62,
+      "chars": 3468,
+      "original": "original/papers/C08.md"
+    },
+    "C09": {
+      "path": "problems/t09-marked-groups/C09.md",
+      "title": "用根的共轭类与中心化子秩分类带中心元的群",
+      "sections": [
+        {
+          "title": "1. 定理",
+          "line": 5
+        },
+        {
+          "title": "2. 在树上读出图表",
+          "line": 42
+        },
+        {
+          "title": "3. 为什么恰好有这些非负参数",
+          "line": 63
+        },
+        {
+          "title": "4. 为什么不会有两种不同的带标记群",
+          "line": 77
+        },
+        {
+          "title": "5. 自由子群的秩",
+          "line": 89
+        },
+        {
+          "title": "6. 与现有分类的逐项对照",
+          "line": 101
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2409.20513",
+        "https://doi.org/10.1112/jlms.70181",
+        "https://arxiv.org/pdf/2409.20513#page=15",
+        "https://arxiv.org/pdf/2409.20513#page=17",
+        "https://arxiv.org/pdf/1307.8297"
+      ],
+      "lines": 117,
+      "chars": 5461,
+      "original": "original/papers/C09.md"
+    },
+    "C10": {
+      "path": "problems/t10-optimal-types/C10.md",
+      "title": "只给成立的自然数集，能反推出的最低代价",
+      "sections": [
+        {
+          "title": "1. 问题与公式",
+          "line": 5
+        },
+        {
+          "title": "证明",
+          "line": 25
+        },
+        {
+          "title": "2. 成本最低与根的选择最少，能否同时实现？",
+          "line": 49
+        },
+        {
+          "title": "3. 两个数值例",
+          "line": 67
+        },
+        {
+          "title": "4. 可检验的后续任务",
+          "line": 85
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/2409.20513#page=12"
+      ],
+      "lines": 89,
+      "chars": 3426,
+      "original": "original/papers/C10.md"
+    },
+    "C11": {
+      "path": "problems/t03-rule-cost/C11.md",
+      "title": "撤掉素数大小限制，恰好两个目标素因子就够",
+      "sections": [
+        {
+          "title": "1. 任意成功表的精确值",
+          "line": 5
+        },
+        {
+          "title": "2. 改用数值衡量代价",
+          "line": 39
+        },
+        {
+          "title": "3. 相关文献与待核问题",
+          "line": 47
+        }
+      ],
+      "urls": [
+        "https://hdl.handle.net/2142/100021",
+        "https://doi.org/10.1016/S0012-365X(03)00133-X",
+        "https://doi.org/10.4230/LIPIcs.ICALP.2021.105"
+      ],
+      "lines": 51,
+      "chars": 2271,
+      "original": "original/papers/C11.md"
+    },
+    "D01": {
+      "path": "problems/t10-optimal-types/D01.md",
+      "title": "知道全部可行次数以后，究竟还有几种最低代价实现？",
+      "sections": [
+        {
+          "title": "1. 范围和例子",
+          "line": 5
+        },
+        {
+          "title": "2. 为什么树的哪部分能决定群",
+          "line": 27
+        },
+        {
+          "title": "3. 精确乘积公式",
+          "line": 51
+        },
+        {
+          "title": "4. 从树计数到类型计数",
+          "line": 92
+        }
+      ],
+      "urls": [],
+      "lines": 102,
+      "chars": 4048,
+      "original": "original/papers/D01.md"
+    },
+    "D02": {
+      "path": "problems/t10-optimal-types/D02.md",
+      "title": "固定极大次数的个数，最多能剩下多少种群？",
+      "sections": [
+        {
+          "title": "1. 交替加入新位置的构造",
+          "line": 19
+        },
+        {
+          "title": "2. 上界要记录一件额外的事",
+          "line": 35
+        },
+        {
+          "title": "3. 合并非单点块的不等式",
+          "line": 52
+        },
+        {
+          "title": "4. 让单点接入，并扩大匹配",
+          "line": 82
+        },
+        {
+          "title": "5. 取等时合并顺序必须怎样？",
+          "line": 103
+        },
+        {
+          "title": "6. 交叉检验范围",
+          "line": 116
+        }
+      ],
+      "urls": [],
+      "lines": 118,
+      "chars": 3912,
+      "original": "original/papers/D02.md"
+    },
+    "D03": {
+      "path": "problems/t14-counting-fibres/D03.md",
+      "title": "给定每个指数的自由子群数，恰好有多少个群？",
+      "sections": [
+        {
+          "title": "1. 两串数字",
+          "line": 5
+        },
+        {
+          "title": "2. 构造",
+          "line": 40
+        },
+        {
+          "title": "3. 自由子群计数能恢复什么",
+          "line": 58
+        },
+        {
+          "title": "4. 为什么所有候选只能是这 $t$ 个",
+          "line": 104
+        },
+        {
+          "title": "5. 什么时候第一次分开",
+          "line": 132
+        },
+        {
+          "title": "6. 一个实际数值和一个有限判定界",
+          "line": 147
+        },
+        {
+          "title": "7. 已知依据与未决归属",
+          "line": 160
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/1307.8297",
+        "https://arxiv.org/pdf/1608.03538#page=2",
+        "https://doi.org/10.1112/jlms/s2-44.1.75",
+        "https://doi.org/10.1006/jabr.1997.7089",
+        "https://api.zbmath.org/v1/document/_search?search_string=doi%3A10.1006%2Fjabr.1997.7089",
+        "https://www.math.auckland.ac.nz/~obrien/research/gnu.pdf#page=8"
+      ],
+      "lines": 166,
+      "chars": 6179,
+      "original": "original/papers/D03.md"
+    },
+    "D04": {
+      "path": "problems/t14-counting-fibres/D04.md",
+      "title": "相同的自由子群计数，能隐藏多大的长期区别？",
+      "sections": [
+        {
+          "title": "1. 两个加强",
+          "line": 5
+        },
+        {
+          "title": "2. 置换计数的三个基本估计",
+          "line": 30
+        },
+        {
+          "title": "3. 普通子群增长",
+          "line": 52
+        },
+        {
+          "title": "4. 使所有实现同时在第 q 项分开",
+          "line": 93
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/1105.1297#page=2"
+      ],
+      "lines": 115,
+      "chars": 4338,
+      "original": "original/papers/D04.md"
+    },
+    "D05": {
+      "path": "problems/t14-counting-fibres/D05.md",
+      "title": "子群数已经不同，小型有限商仍可完全相同",
+      "sections": [
+        {
+          "title": "1. 有限商的阶下界",
+          "line": 16
+        },
+        {
+          "title": "2. 置换次数下界",
+          "line": 30
+        },
+        {
+          "title": "3. 显式构造一个只出现在一边的有限商",
+          "line": 45
+        },
+        {
+          "title": "4. 有限商存在性的文献边界",
+          "line": 57
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/1209.5169#page=1",
+        "https://arxiv.org/pdf/2409.20513#page=2"
+      ],
+      "lines": 61,
+      "chars": 3905,
+      "original": "original/papers/D05.md"
+    },
+    "D06": {
+      "path": "problems/t10-optimal-types/D06.md",
+      "title": "从一串数恢复最优类型数，重新放回拓扑",
+      "sections": [
+        {
+          "title": "1. 从根的存在性到自由子群数，再回到所有实现",
+          "line": 5
+        },
+        {
+          "title": "2. 以拓扑覆盖为操作",
+          "line": 35
+        }
+      ],
+      "urls": [
+        "https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf"
+      ],
+      "lines": 46,
+      "chars": 2136,
+      "original": "original/papers/D06.md"
+    },
+    "D07": {
+      "path": "notes/D07.md",
+      "title": "计数反演的核查要点与文献边界",
+      "sections": [
+        {
+          "title": "已纠正的推理及容易混淆的条件",
+          "line": 3
+        },
+        {
+          "title": "文献边界",
+          "line": 11
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/2409.20513#page=12",
+        "https://arxiv.org/pdf/1102.2708#page=4",
+        "https://arxiv.org/pdf/1608.03538#page=2",
+        "https://arxiv.org/pdf/1404.1258#page=7",
+        "https://doi.org/10.1112/jlms/s2-44.1.75",
+        "https://doi.org/10.1006/jabr.1997.7089",
+        "https://api.zbmath.org/v1/document/_search?search_string=doi%3A10.1112%2Fjlms%2Fs2-44.1.75",
+        "https://api.zbmath.org/v1/document/_search?search_string=doi%3A10.1006%2Fjabr.1997.7089",
+        "https://arxiv.org/pdf/1105.1297#page=2",
+        "https://www.math.auckland.ac.nz/~obrien/research/gnu.pdf#page=8"
+      ],
+      "lines": 20,
+      "chars": 1732,
+      "original": "original/papers/D07.md"
+    },
+    "E01": {
+      "path": "problems/t19-chordal-graphs/E01.md",
+      "title": "弦图上有限群图积的子群增长",
+      "sections": [
+        {
+          "title": "1. 命题",
+          "line": 5
+        },
+        {
+          "title": "2. 把作用数约束到每一个点",
+          "line": 34
+        },
+        {
+          "title": "3. 单点不等式的证明",
+          "line": 63
+        },
+        {
+          "title": "4. 下界与传递性",
+          "line": 119
+        },
+        {
+          "title": "5. 对照和边界",
+          "line": 140
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/1805.03893#page=5",
+        "https://arxiv.org/abs/1805.03893",
+        "https://doi.org/10.1112/jlms.12277",
+        "https://doi.org/10.1080/00927870601074855",
+        "https://arxiv.org/pdf/1105.1297#page=2",
+        "https://ems.press/content/serial-article-files/32030#page=5"
+      ],
+      "lines": 145,
+      "chars": 5224,
+      "original": "original/papers/E01.md"
+    },
+    "E02": {
+      "path": "problems/t20-euler-equality/E02.md",
+      "title": "何时普通子群与自由子群增长相同？",
+      "sections": [
+        {
+          "title": "1. 先从有限作用读出增长系数",
+          "line": 35
+        },
+        {
+          "title": "2. 用固定点重写目标",
+          "line": 75
+        },
+        {
+          "title": "3. 只让一个共轭类产生贡献",
+          "line": 97
+        },
+        {
+          "title": "4. 可计算性与几个检验",
+          "line": 113
+        },
+        {
+          "title": "5. 归属",
+          "line": 131
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/1105.1297#page=2",
+        "https://ems.press/content/serial-article-files/32030#page=14",
+        "https://doi.org/10.1007/s11856-010-0044-7",
+        "https://doi.org/10.4171/JEMS/522",
+        "https://arxiv.org/pdf/0910.4419#page=12"
+      ],
+      "lines": 135,
+      "chars": 5963,
+      "original": "original/papers/E02.md"
+    },
+    "E03": {
+      "path": "problems/t21-all-indices/E03.md",
+      "title": "从上极限到每个充分大的指数",
+      "sections": [
+        {
+          "title": "1. 去除有限正规核",
+          "line": 17
+        },
+        {
+          "title": "2. 有限作用的图与换边",
+          "line": 25
+        },
+        {
+          "title": "3. 选择一条可用的边",
+          "line": 33
+        },
+        {
+          "title": "4. 两种只差一个点的部件",
+          "line": 43
+        },
+        {
+          "title": "5. 连接与重数",
+          "line": 64
+        },
+        {
+          "title": "核查范围",
+          "line": 91
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/1105.1297#page=2"
+      ],
+      "lines": 93,
+      "chars": 4255,
+      "original": "original/papers/E03.md"
+    },
+    "E04": {
+      "path": "problems/t22-growth-spectrum/E04.md",
+      "title": "一串自由子群数允许的全部增长系数",
+      "sections": [
+        {
+          "title": "1. 排除树以外的实现",
+          "line": 17
+        },
+        {
+          "title": "2. 为什么不能插入别的实数",
+          "line": 33
+        },
+        {
+          "title": "3. 改变哪些操作被认作同一个",
+          "line": 51
+        },
+        {
+          "title": "4. 去掉树条件会发生什么",
+          "line": 59
+        },
+        {
+          "title": "5. 对指定的每个速度，构造的群在第三项就已分开",
+          "line": 71
+        }
+      ],
+      "urls": [],
+      "lines": 96,
+      "chars": 3614,
+      "original": "original/papers/E04.md"
+    },
+    "E05": {
+      "path": "problems/t21-all-indices/E05.md",
+      "title": "从全部作用到传递作用只损失多项式",
+      "sections": [
+        {
+          "title": "1. 计算全部作用",
+          "line": 20
+        },
+        {
+          "title": "2. 全部作用中有一个大轨道",
+          "line": 53
+        },
+        {
+          "title": "3. 先把大轨道移到有限核的商群",
+          "line": 87
+        },
+        {
+          "title": "4. 补到指定大小，仅损失一个多项式",
+          "line": 99
+        },
+        {
+          "title": "5. 为什么排除虚循环群",
+          "line": 126
+        }
+      ],
+      "urls": [],
+      "lines": 135,
+      "chars": 4195,
+      "original": "original/papers/E05.md"
+    },
+    "E06": {
+      "path": "problems/t21-all-indices/E06.md",
+      "title": "对数增长的有理幂展开",
+      "sections": [
+        {
+          "title": "1. 把所有极大值的候选压到有限条曲线",
+          "line": 30
+        },
+        {
+          "title": "2. 消去会产生混合对数的系数",
+          "line": 42
+        },
+        {
+          "title": "3. 确认首两项",
+          "line": 77
+        },
+        {
+          "title": "4. 一个可手算的检验",
+          "line": 83
+        },
+        {
+          "title": "5. 依赖说明",
+          "line": 105
+        }
+      ],
+      "urls": [
+        "https://doi.org/10.1007/s002220050091"
+      ],
+      "lines": 107,
+      "chars": 3390,
+      "original": "original/papers/E06.md"
+    },
+    "E07": {
+      "path": "problems/t25-local-formulas/E07.md",
+      "title": "两种从局部操作计算增长的办法",
+      "sections": [
+        {
+          "title": "1. 循环群树化为挑选不相交的子树",
+          "line": 5
+        },
+        {
+          "title": "2. 允许在弦图顶点放无限群",
+          "line": 36
+        },
+        {
+          "title": "3. 弦图上何时取自由增长系数",
+          "line": 90
+        }
+      ],
+      "urls": [],
+      "lines": 114,
+      "chars": 4672,
+      "original": "original/papers/E07.md"
+    },
+    "E08": {
+      "path": "notes/E08.md",
+      "title": "增长系数的相关文献与有限核对",
+      "sections": [
+        {
+          "title": "T15 的另一条论证途径",
+          "line": 5
+        },
+        {
+          "title": "已有结果及尚待确认的边界",
+          "line": 9
+        },
+        {
+          "title": "计算与反驳记录",
+          "line": 22
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/1105.1297#page=2",
+        "https://doi.org/10.1007/s11856-010-0044-7",
+        "https://arxiv.org/abs/1105.1297",
+        "https://ems.press/content/serial-article-files/32030#page=4",
+        "https://arxiv.org/pdf/0910.4419#page=12",
+        "https://arxiv.org/pdf/1805.03893#page=5",
+        "https://arxiv.org/pdf/1806.10527#page=2",
+        "https://doi.org/10.1007/s002220050091",
+        "https://doi.org/10.1090/S0025-5718-1981-0606522-9",
+        "https://doi.org/10.1112/jlms/s2-44.1.75",
+        "https://doi.org/10.1006/jabr.1997.7089"
+      ],
+      "lines": 30,
+      "chars": 2229,
+      "original": "original/papers/E08.md"
+    },
+    "F01": {
+      "path": "problems/t27-flat-covers/F01.md",
+      "title": "哪些次数的覆盖允许辛结构？",
+      "sections": [
+        {
+          "title": "1. 先看两个八维例子",
+          "line": 13
+        },
+        {
+          "title": "2. 一条联通几何和上同调的判据",
+          "line": 32
+        },
+        {
+          "title": "3. 在所有覆盖中求最小次数",
+          "line": 46
+        },
+        {
+          "title": "4. 固定维数下的锋利上界",
+          "line": 73
+        },
+        {
+          "title": "5. 归属及与原始问题的关系",
+          "line": 99
+        }
+      ],
+      "urls": [
+        "https://doi.org/10.1090/S0002-9939-2011-10729-9",
+        "https://arxiv.org/pdf/1703.08302#page=1",
+        "https://arxiv.org/pdf/0911.2459#page=2",
+        "https://arxiv.org/pdf/2309.13740#page=4",
+        "https://arxiv.org/pdf/1103.0249#page=15",
+        "https://arxiv.org/pdf/1005.1157#page=3"
+      ],
+      "lines": 105,
+      "chars": 4410,
+      "original": "original/papers/F01.md"
+    },
+    "F02": {
+      "path": "problems/t27-flat-covers/F02.md",
+      "title": "第几个方向才显出障碍？",
+      "sections": [
+        {
+          "title": "1. 首次失败由交错多线性形式控制",
+          "line": 7
+        },
+        {
+          "title": "2. 只在坐标子群上看，任意向下封闭的表都可实现",
+          "line": 45
+        },
+        {
+          "title": "3. 指定每个坐标覆盖上的整套矩阵操作",
+          "line": 61
+        },
+        {
+          "title": "4. 与哪些已有工具相交",
+          "line": 96
+        },
+        {
+          "title": "5. 所有子群的表也有精确判别",
+          "line": 102
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/1601.07633#page=8",
+        "https://arxiv.org/pdf/1001.2554#page=2"
+      ],
+      "lines": 114,
+      "chars": 4857,
+      "original": "original/papers/F02.md"
+    },
+    "F03": {
+      "path": "problems/t32-test-width/F03.md",
+      "title": "上同调操作需要多宽的测试空间？",
+      "sections": [
+        {
+          "title": "1. 定义及精确阈值",
+          "line": 5
+        },
+        {
+          "title": "2. 逐项计数与反演",
+          "line": 31
+        },
+        {
+          "title": "3. 把同一个测试切成两段",
+          "line": 62
+        },
+        {
+          "title": "4. 为什么不能再窄",
+          "line": 85
+        },
+        {
+          "title": "5. 具体算一次，三个次数之差只需宽度 1",
+          "line": 105
+        },
+        {
+          "title": "6. 归属与局限",
+          "line": 125
+        }
+      ],
+      "urls": [
+        "https://doi.org/10.2307/1969932",
+        "https://www.math.ias.edu/~lurie/917notes/Lecture13.pdf",
+        "https://www.math.ias.edu/~lurie/917notes/Lecture3.pdf",
+        "https://www.math.ias.edu/~lurie/917notes/Lecture4.pdf",
+        "https://www.math.ias.edu/~lurie/917notes/Lecture7.pdf"
+      ],
+      "lines": 129,
+      "chars": 4936,
+      "original": "original/papers/F03.md"
+    },
+    "F04": {
+      "path": "problems/t33-parallel-structures/F04.md",
+      "title": "多少个平行复结构能读出乘积分解？",
+      "sections": [
+        {
+          "title": "1. 八维反例与向量模型",
+          "line": 24
+        },
+        {
+          "title": "2. 用固定数目的辅助结构表示一次任意选择",
+          "line": 34
+        },
+        {
+          "title": "3. 少量符号测量区分整数矩阵",
+          "line": 66
+        },
+        {
+          "title": "4. 上界与包含关系",
+          "line": 82
+        },
+        {
+          "title": "5. 下界",
+          "line": 103
+        },
+        {
+          "title": "6. 与组合数学及文献的关系",
+          "line": 113
+        },
+        {
+          "title": "7. 纯 H 型的另一条短路",
+          "line": 127
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1611.01554",
+        "https://arxiv.org/abs/1402.6642",
+        "https://arxiv.org/abs/alg-geom/9705025",
+        "https://arxiv.org/abs/2005.03109",
+        "https://doi.org/10.1016/j.orl.2005.09.008",
+        "https://doi.org/10.1023/A:1022441506632"
+      ],
+      "lines": 140,
+      "chars": 6877,
+      "original": "original/papers/F04.md"
+    },
+    "F05": {
+      "path": "problems/t34-exact-asymptotics/F05.md",
+      "title": "有限中心化子情形的精确子群渐近",
+      "sections": [
+        {
+          "title": "1. 把重数坐标换为固定点坐标",
+          "line": 37
+        },
+        {
+          "title": "2. 指数主项与集中",
+          "line": 70
+        },
+        {
+          "title": "3. 局部求和及常数",
+          "line": 148
+        },
+        {
+          "title": "4. 传递概率与有限性",
+          "line": 182
+        },
+        {
+          "title": "5. 非平凡合并的检验",
+          "line": 194
+        }
+      ],
+      "urls": [
+        "https://link.springer.com/content/pdf/10.1007/BF01195003.pdf#page=27",
+        "https://link.springer.com/content/pdf/10.1007/s002220050091.pdf#page=13"
+      ],
+      "lines": 208,
+      "chars": 6990,
+      "original": "original/papers/F05.md"
+    },
+    "F06": {
+      "path": "problems/t34-exact-asymptotics/F06.md",
+      "title": "局部固定点数据的格指数",
+      "sections": [
+        {
+          "title": "1. 非平凡稳定子给出的因子",
+          "line": 19
+        },
+        {
+          "title": "2. 平凡稳定子留下的剩余类",
+          "line": 31
+        },
+        {
+          "title": "素数分层的形状",
+          "line": 41
+        },
+        {
+          "title": "3. 用有限集的直积隔离一个素数分量",
+          "line": 54
+        }
+      ],
+      "urls": [],
+      "lines": 67,
+      "chars": 2691,
+      "original": "original/papers/F06.md"
+    },
+    "F07": {
+      "path": "problems/t35-odd-covers/F07.md",
+      "title": "预先指定辛覆盖的奇数次数及最小维数",
+      "sections": [
+        {
+          "title": "一张有重复素因子的表",
+          "line": 32
+        },
+        {
+          "title": "1. 平直流形上的几何判据",
+          "line": 36
+        },
+        {
+          "title": "2. 二面体作用中的两个必需方向",
+          "line": 49
+        },
+        {
+          "title": "3. 哪一个奇指数能消除哪一块障碍",
+          "line": 67
+        },
+        {
+          "title": "4. 从给定表构造流形",
+          "line": 97
+        },
+        {
+          "title": "5. 为什么无法降低维数",
+          "line": 113
+        },
+        {
+          "title": "6. 加强，旋转阶允许偶数仍无法省维",
+          "line": 130
+        },
+        {
+          "title": "7. 两个边界检验",
+          "line": 145
+        },
+        {
+          "title": "8. 相关文献",
+          "line": 165
+        }
+      ],
+      "urls": [
+        "https://doi.org/10.1007/BF01442498",
+        "https://doi.org/10.1017/S0305004198002709"
+      ],
+      "lines": 167,
+      "chars": 8195,
+      "original": "original/papers/F07.md"
+    },
+    "F08": {
+      "path": "problems/t35-odd-covers/F08.md",
+      "title": "同一张次数表的维数成本",
+      "sections": [
+        {
+          "title": "1. 不限制完整群的下界",
+          "line": 21
+        },
+        {
+          "title": "2. 把一个高阶旋转拆成多个有名字的低阶旋转",
+          "line": 38
+        },
+        {
+          "title": "3. 比较",
+          "line": 60
+        }
+      ],
+      "urls": [],
+      "lines": 71,
+      "chars": 3043,
+      "original": "original/papers/F08.md"
+    },
+    "F09": {
+      "path": "notes/F09.md",
+      "title": "覆盖、联合测量和渐近例子的核对范围",
+      "sections": [
+        {
+          "title": "有限中心化子的附加假设",
+          "line": 3
+        },
+        {
+          "title": "数值范围",
+          "line": 9
+        },
+        {
+          "title": "审查后的扩大样本",
+          "line": 23
+        }
+      ],
+      "urls": [],
+      "lines": 25,
+      "chars": 1381,
+      "original": "original/papers/F09.md"
+    },
+    "G01": {
+      "path": "problems/u07-examples/G01.md",
+      "title": "哪些自然数允许这件事发生？ 78 个例子",
+      "sections": [
+        {
+          "title": "Ⅰ　给同一堆向量装上一种乘法",
+          "line": 5
+        },
+        {
+          "title": "Ⅱ　只看线性变换、垂直、长度和体积",
+          "line": 27
+        },
+        {
+          "title": "Ⅲ　在同一族球面上，究竟能做什么？",
+          "line": 54
+        },
+        {
+          "title": "Ⅳ　空间的维数也会从收敛、返回和传播里出现",
+          "line": 90
+        },
+        {
+          "title": "Ⅴ　把空间固定，让自然数改记操作的阶、面的数目或同时处理的点数",
+          "line": 111
+        },
+        {
+          "title": "Ⅵ　固定一个拓扑空间或代数，让自然数记对象的层数、输入数或表示维数",
+          "line": 135
+        },
+        {
+          "title": "读到哪一类，再查哪一处",
+          "line": 155
+        }
+      ],
+      "urls": [
+        "https://arxiv.org/abs/math/0105155",
+        "https://doi.org/10.2307/1970147",
+        "https://doi.org/10.2307/1970213",
+        "https://doi.org/10.1007/BF02564418",
+        "https://arxiv.org/abs/1212.3515",
+        "https://arxiv.org/abs/1707.03883",
+        "https://www.math.uchicago.edu/~lawler/srwbook.pdf",
+        "https://www.math.ucdavis.edu/~hunter/pdes/ch3.pdf",
+        "https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf",
+        "https://math.mit.edu/~etingof/replect.pdf",
+        "https://arxiv.org/abs/1201.0557"
+      ],
+      "lines": 165,
+      "chars": 9765,
+      "original": "original/papers/G01.md"
+    }
+  },
+  "finite_checks": [
+    {
+      "file": "original/code/check01.py",
+      "scope": "二元域二阶含幺子代数和非线性例子",
+      "examples_in": [
+        "A02"
+      ]
+    },
+    {
+      "file": "original/code/check02.py",
+      "scope": "四题有限算例、时刻集和轨道下界。单位根枚举用 15 次，原题用 35 次",
+      "examples_in": [
+        "B02",
+        "B03",
+        "B09",
+        "B10"
+      ]
+    },
+    {
+      "file": "original/code/check03.py",
+      "scope": "四个位置的二元图及放宽容量后的构造",
+      "examples_in": [
+        "B11"
+      ]
+    },
+    {
+      "file": "original/code/check04.py",
+      "scope": "权重、成功表、门槛及矩阵重数的有限算例",
+      "examples_in": [
+        "C01",
+        "C03",
+        "C04",
+        "C05",
+        "C11"
+      ]
+    },
+    {
+      "file": "original/code/check05.py",
+      "scope": "树费用与单根类成本。调用 check04.py 中的函数",
+      "examples_in": [
+        "C10"
+      ]
+    },
+    {
+      "file": "original/code/check06.py",
+      "scope": "最优同构类型与极值小例",
+      "examples_in": [
+        "D01",
+        "D02"
+      ]
+    },
+    {
+      "file": "original/code/check07.py",
+      "scope": "群树置换计数与子群数",
+      "examples_in": [
+        "D03",
+        "D04"
+      ]
+    },
+    {
+      "file": "original/code/check08.py",
+      "scope": "弦图、嵌入、树及自由积，--six 加入六点枚举",
+      "examples_in": [
+        "E01",
+        "E02",
+        "E04",
+        "E06",
+        "E07"
+      ]
+    },
+    {
+      "file": "original/code/check09.py",
+      "scope": "覆盖、测量与群作用，--large 运行扩展规模。含浮点近似",
+      "examples_in": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F07"
+      ]
+    }
+  ],
+  "review_files": {
+    "pdf": "review/main.pdf",
+    "index": "review/审查索引.md",
+    "source": "review/main.tex"
+  }
+}

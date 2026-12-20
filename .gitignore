@@ -9,3 +9,6 @@ review/*.out
 review/*.synctex.gz
 review/*.fls
 review/*.fdb_latexmk
+
+Thumbs.db
+selection*.txt
