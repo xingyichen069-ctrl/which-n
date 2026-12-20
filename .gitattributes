@@ -1,0 +1,6 @@
+# Preserve the published files exactly, including line endings and archive checksums.
+original/** -text
+review/** -text
+downloads/** -text
+*.pdf binary
+*.zip binary

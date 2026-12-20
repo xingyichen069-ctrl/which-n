@@ -1,0 +1,14 @@
+Input: 66 manifest entries checked, 50 papers in text.
+U09: all 2^35 subsets, zero sums incl. empty/full: 158 [(0, 1), (5, 7), (7, 5), (10, 21), (14, 10), (15, 35), (20, 35), (21, 10), (25, 21), (28, 5), (30, 7), (35, 1)]
+T12: trees, min trees, types, multiplicities: (125, 8, 4, [1, 1, 3, 3])
+T13: 7-element example, trees, min trees, types: (16807, 36, 36)
+T14: first differing index 17; counts and difference: 51198502051150947128161 1185276728161 51198502049965670400000
+T19: chordal graphs, subgroups, non-product (S3 vs (C2)^4), distinct orbit tables, cases: 822 1362 960 748 1119564
+T29: rank-4 parity patterns (0=all pass): [(0, 1), (1, 30720), (2, 2016), (3, 30), (4, 1)]
+T35-36: odd rotation order 3..105, antichain-index pairs: 342
+T37 lemma: p=3, k=6; subspaces=56632, no all-ones=53968, max |C||Stab(C)|=729
+T37 lemma: p=5, k=5; subspaces=42176, no all-ones=41056, max |C||Stab(C)|=625
+T37: 8 <= D(3,3) <= 16 (k0=3)
+T37: 10 <= D(5,2) <= 12 (k0=2)
+T37: 12 <= D(3,6) <= 34 (k0=5)
+T37: 18 <= D(5,4) <= 24 (k0=4)
