@@ -67,99 +67,117 @@ $$
 
 [独立审查报告](review/main.pdf) 对 58 条主张作分组初审，并对部分证明作独立推导和有限复算。报告第 4 节的反例针对定理 34 **放宽假设后的命题**；第 5.1 节给出对定理 37 下界的补强。两者均属于审查意见，未并入原稿。各条的核查深度见[审查索引](review/审查索引.md)；审查不构成正式同行评议或发表优先权认定。
 
-## 分篇目录
+## 分篇目录与命题索引
+
+下表按研究内容拟定题名，点击题名可读原稿。编号沿用[原稿索引](original/index.json)：T 表示定理及推论，U 表示其他主张。同一命题可见于多篇，破折号表示该篇未单独列入命题索引。
 
 [原稿说明](original/README.txt) · [原稿附带程序](original/code) · [审查报告文献库](review/references.bib)
 
 <details>
-<summary>A · 操作、生成与可分辨性（3 篇）</summary>
+<summary>A · 代数与拓扑中的成立集、生成秩与可辨识性（3 篇）</summary>
 
-- [A01 从数字能倒推什么？](original/papers/A01.md)
-- [A02 一个起点究竟值几步？](original/papers/A02.md)
-- [A03 从读数到选择与有限观察](original/papers/A03.md)
-
-</details>
-
-<details>
-<summary>B · 有限问题、四道题及推广（11 篇）</summary>
-
-- [B01 从成立集回到动作](original/papers/B01.md)
-- [B02 四道题目](original/papers/B02.md)
-- [B03 四题解答一 从操作寻找必要条件](original/papers/B03.md)
-- [B04 四题解答二 直接证明与分圆多项式附证](original/papers/B04.md)
-- [B05 第三组解答 等角直线与平移消去](original/papers/B05.md)
-- [B06 第三组解答 共同避碰与抽牌分布](original/papers/B06.md)
-- [B07 四题的解法比较与插值引理](original/papers/B07.md)
-- [B08 移动一个分圆因子的构造与四题文献](original/papers/B08.md)
-- [B09 同一套时刻，三种“能做到”](original/papers/B09.md)
-- [B10 两个位置合起来才能看见的差异，能有多少处？](original/papers/B10.md)
-- [B11 同样四个位置、同样三对，为什么一张图行，另一张不行？](original/papers/B11.md)
+| 篇号 | 研究题名 | 命题编号 |
+| :--- | :--- | :--- |
+| A01 | [不可约表示维数、有限覆盖次数与循环对称运算元数的实现](original/papers/A01.md) | U01、U02 |
+| A02 | [闭包系统的生成秩与链长：交换公理及算子代数判据](original/papers/A02.md) | U03 |
+| A03 | [半环同态、等变选择与有限观测的辨识限度](original/papers/A03.md) | U04、U05、U06 |
 
 </details>
 
 <details>
-<summary>C · 普遍开根、图表与实现代价（11 篇）</summary>
+<summary>B · 有限构型、平移消去与群作用的轨道结构（11 篇）</summary>
 
-- [C01 可重复次数 从成立集到普遍构造](original/papers/C01.md)
-- [C02 同一条闭路的三张次数表](original/papers/C02.md)
-- [C03 能不能指定究竟要用哪几条操作规则？](original/papers/C03.md)
-- [C04 从成功集合反推最少需要几种素因子](original/papers/C04.md)
-- [C05 把普遍推论放进一间固定维数的复向量空间](original/papers/C05.md)
-- [C06 两种理论中，连“有哪些做法”都能一起保留吗？](original/papers/C06.md)
-- [C07 任意有限的开根图表，都能从一条闭路读出来](original/papers/C07.md)
-- [C08 继续取样 同一个 n，究竟在重复什么](original/papers/C08.md)
-- [C09 用根的共轭类与中心化子秩分类带中心元的群](original/papers/C09.md)
-- [C10 只给成立的自然数集，能反推出的最低代价](original/papers/C10.md)
-- [C11 撤掉素数大小限制，恰好两个目标素因子就够](original/papers/C11.md)
-
-</details>
-
-<details>
-<summary>D · 最小实现与子群计数反演（7 篇）</summary>
-
-- [D01 知道全部可行次数以后，究竟还有几种最低代价实现？](original/papers/D01.md)
-- [D02 固定极大次数的个数，最多能剩下多少种群？](original/papers/D02.md)
-- [D03 给定每个指数的自由子群数，恰好有多少个群？](original/papers/D03.md)
-- [D04 相同的自由子群计数，能隐藏多大的长期区别？](original/papers/D04.md)
-- [D05 子群数已经不同，小型有限商仍可完全相同](original/papers/D05.md)
-- [D06 从一串数恢复最优类型数，重新放回拓扑](original/papers/D06.md)
-- [D07 计数反演的核查要点与文献边界](original/papers/D07.md)
+| 篇号 | 研究题名 | 命题编号 |
+| :--- | :--- | :--- |
+| B01 | [成立集相同的数学问题：构造方法与必要条件的比较](original/papers/B01.md) | U07 |
+| B02 | [等角直线、平移消去、轨道避碰与离散卷积四题](original/papers/B02.md) | — |
+| B03 | [四题的构造与必要条件：谱分解、傅里叶分析及多项式方法](original/papers/B03.md) | U08、U09、U10、U11 |
+| B04 | [四题的直接证明及分圆多项式不可约性的附证](original/papers/B04.md) | U08、U09、U10、U11 |
+| B05 | [六维实等角紧框架的基数与周期函数的平移消去](original/papers/B05.md) | U08、U09 |
+| B06 | [模环上的同步避碰与离散均匀分布的卷积分解](original/papers/B06.md) | U10、U11 |
+| B07 | [四题证明方法的比较：交换环上的插值与有限差分](original/papers/B07.md) | U08、U09、U10 |
+| B08 | [离散卷积分解的分圆因子构造与四题的文献对照](original/papers/B08.md) | U11 |
+| B09 | [同步避碰问题的逐模解、相容解与整数解](original/papers/B09.md) | U12 |
+| B10 | [有限群作用的单点轨道与双点轨道：轨道扩张的定量界](original/papers/B10.md) | U13 |
+| B11 | [群作用的双点可分辨图与向上封闭可分辨族的实现](original/papers/B11.md) | U14 |
 
 </details>
 
 <details>
-<summary>E · 图积与虚自由群的子群增长（8 篇）</summary>
+<summary>C · 普遍开根判据、根类图表与最小实现代价（11 篇）</summary>
 
-- [E01 弦图上有限群图积的子群增长](original/papers/E01.md)
-- [E02 何时普通子群与自由子群增长相同？](original/papers/E02.md)
-- [E03 从上极限到每个充分大的指数](original/papers/E03.md)
-- [E04 一串自由子群数允许的全部增长系数](original/papers/E04.md)
-- [E05 从全部作用到传递作用只损失多项式](original/papers/E05.md)
-- [E06 对数增长的有理幂展开](original/papers/E06.md)
-- [E07 两种从局部操作计算增长的办法](original/papers/E07.md)
-- [E08 增长系数的相关文献与有限核对](original/papers/E08.md)
-
-</details>
-
-<details>
-<summary>F · 覆盖、几何测量与精确渐近（9 篇）</summary>
-
-- [F01 哪些次数的覆盖允许辛结构？](original/papers/F01.md)
-- [F02 第几个方向才显出障碍？](original/papers/F02.md)
-- [F03 上同调操作需要多宽的测试空间？](original/papers/F03.md)
-- [F04 多少个平行复结构能读出乘积分解？](original/papers/F04.md)
-- [F05 有限中心化子情形的精确子群渐近](original/papers/F05.md)
-- [F06 局部固定点数据的格指数](original/papers/F06.md)
-- [F07 预先指定辛覆盖的奇数次数及最小维数](original/papers/F07.md)
-- [F08 同一张次数表的维数成本](original/papers/F08.md)
-- [F09 覆盖、联合测量和渐近例子的核对范围](original/papers/F09.md)
+| 篇号 | 研究题名 | 命题编号 |
+| :--- | :--- | :--- |
+| C01 | [幺半群与群中开根次数的普遍蕴涵判据](original/papers/C01.md) | T01 |
+| C02 | [带基点闭路的逐点、同伦与同调开根次数集的同时实现](original/papers/C02.md) | T02 |
+| C03 | [素数倍乘的单射性与开根蕴涵：向上封闭族的实现及图判据](original/papers/C03.md) | T03、T04、T04a |
+| C04 | [大素数条件下的开根蕴涵：目标次数的素因子数最小化与冲突图染色](original/papers/C04.md) | T05、U15 |
+| C05 | [开根蕴涵的复线性实现与最小环境维数](original/papers/C05.md) | T06 |
+| C06 | [闭路与矩阵模型中联合解类的对应及重数反演](original/papers/C06.md) | T07 |
+| C07 | [整除偏序上有限支撑根类图表的拓扑实现](original/papers/C07.md) | T08 |
+| C08 | [重复分解与开根问题中的次数集、解类及降次映射](original/papers/C08.md) | U07 |
+| C09 | [带标记无挠群的分类：根类图表与中心化子的第一 Betti 数](original/papers/C09.md) | T09 |
+| C10 | [给定开根次数集的最小秩实现与加权最小生成树](original/papers/C10.md) | T10、T10a |
+| C11 | [无素数大小限制时开根蕴涵的双素因子构造及其最优性](original/papers/C11.md) | T11 |
 
 </details>
 
 <details>
-<summary>G · 背景例题（1 篇）</summary>
+<summary>D · 带标记群的最优实现与子群计数反演（7 篇）</summary>
 
-- [G01 哪些自然数允许这件事发生？ 78 个例子](original/papers/G01.md)
+| 篇号 | 研究题名 | 命题编号 |
+| :--- | :--- | :--- |
+| D01 | [最优实现的同构类型计数：乘积公式与唯一性判据](original/papers/D01.md) | T12 |
+| D02 | [固定整除极大元个数时最优实现类型数的精确上界](original/papers/D02.md) | T13 |
+| D03 | [自由子群计数序列的逆问题：任意有限重数的实现](original/papers/D03.md) | T14 |
+| D04 | [自由子群计数相同的群：普通子群计数的首次分歧与增长率](original/papers/D04.md) | T15、T16 |
+| D05 | [区分非同构群的有限商：阶与忠实置换次数的界](original/papers/D05.md) | T17 |
+| D06 | [自由子群计数的反演：根类数、最优实现类型数与带基点覆盖](original/papers/D06.md) | T18 |
+| D07 | [最优实现与计数反演的证明修订及文献比较](original/papers/D07.md) | — |
+
+</details>
+
+<details>
+<summary>E · 图积与虚自由群的子群增长系数及渐近展开（8 篇）</summary>
+
+| 篇号 | 研究题名 | 命题编号 |
+| :--- | :--- | :--- |
+| E01 | [弦图上有限群图积的子群增长与互不相邻团的权重极值](original/papers/E01.md) | T19 |
+| E02 | [普通子群与自由子群增长系数相等的中心化子判据](original/papers/E02.md) | T20 |
+| E03 | [虚自由群的子群增长：逐项渐近式与增长系数极限的存在性](original/papers/E03.md) | T21 |
+| E04 | [一族自由子群计数序列对应的普通子群增长系数谱](original/papers/E04.md) | T22 |
+| E05 | [虚自由群的有限置换作用：传递作用占比的多项式下界](original/papers/E05.md) | T23 |
+| E06 | [虚自由群的子群增长：对数渐近式中的有理幂项](original/papers/E06.md) | T24 |
+| E07 | [有限循环群构成的群树与弦图图积的增长系数公式](original/papers/E07.md) | T25、T26、U16 |
+| E08 | [子群增长系数的文献比较、替代证明与有限检验](original/papers/E08.md) | — |
+
+</details>
+
+<details>
+<summary>F · 辛覆盖、几何反演与子群计数的精确渐近（9 篇）</summary>
+
+F01、F02 与 F07、F08 研究平直流形的辛覆盖；F03、F04 研究拓扑与几何不变量的恢复；F05、F06 延续 E 组的虚自由群计数问题。
+
+| 篇号 | 研究题名 | 命题编号 |
+| :--- | :--- | :--- |
+| F01 | [平直流形的辛覆盖：完整群为初等阿贝尔 2 群时的最小次数与计数](original/papers/F01.md) | T27、T28 |
+| F02 | [中间覆盖的辛结构障碍、可行子群族与平行矩阵代数作用](original/papers/F02.md) | T29、T30、T31、U17 |
+| F03 | [辨识模 2 稳定上同调运算所需的最小测试宽度](original/papers/F03.md) | T32 |
+| F04 | [由平行复结构的 Gram 矩阵恢复 de Rham 因子的类型与维数](original/papers/F04.md) | T33、U18 |
+| F05 | [虚自由群的子群计数：有限中心化子条件下的精确渐近式](original/papers/F05.md) | T34 |
+| F06 | [有限群图中局部固定点计数的整除条件与格指数公式](original/papers/F06.md) | T34 |
+| F07 | [辛覆盖奇数次数集的实现与二面体完整群下的最小维数](original/papers/F07.md) | T35、T36、U19 |
+| F08 | [辛覆盖次数集的最小实现维数：不限制完整群的奇素数幂情形](original/papers/F08.md) | T37 |
+| F09 | [辛覆盖与联合测量的有限检验及子群渐近公式的适用条件](original/papers/F09.md) | — |
+
+</details>
+
+<details>
+<summary>G · 自然数成立集的经典实例与文献来源（1 篇）</summary>
+
+| 篇号 | 研究题名 | 命题编号 |
+| :--- | :--- | :--- |
+| G01 | [代数、几何、拓扑与分析中的成立集：78 个例题及文献线索](original/papers/G01.md) | U07 |
 
 </details>
 
